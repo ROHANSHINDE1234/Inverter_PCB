@@ -28,7 +28,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inverter_PCB:Converter_DCDC_Mornsun_B_S-1WR3_SIP4_P2.54mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -189,7 +189,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inverter_PCB:BluePill_PinSocket_2x20_P2.54mm_Row15.24mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
