@@ -2,9 +2,60 @@
 	(version 20260306)
 	(generator "eeschema")
 	(generator_version "10.0")
-	(uuid 72565202-2a5d-4265-b7dd-d6755e8512d7)
+	(uuid "72565202-2a5d-4265-b7dd-d6755e8512d7")
 	(paper "A4")
+	(title_block
+		(title "12V to 230V Pure Sine Inverter")
+		(date "2026-12-16")
+		(rev "A")
+	)
 	(lib_symbols)
+	(sheet
+		(at 29.21 27.94)
+		(size 49.53 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cc831510-98ef-4652-996c-e23ea3465116")
+		(property "Sheetname" "Stage 2 Supply"
+			(at 29.21 27.2284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Stage2_Supply.kicad_sch"
+			(at 29.21 50.1146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7"
+					(page "2")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
