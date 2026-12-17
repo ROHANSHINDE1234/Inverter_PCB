@@ -5,8 +5,8 @@
 	(uuid "69c836e5-fbac-41f3-8f40-59e2f0b3e350")
 	(paper "A4")
 	(title_block
-		(title "12V to 230V Pure Sine Inverter")
-		(date "2026-12-17")
+		(title "Push-Pull DC/AC Inverter - Arduino Shield")
+		(date "2026-11-14")
 		(rev "A")
 	)
 	(lib_symbols
