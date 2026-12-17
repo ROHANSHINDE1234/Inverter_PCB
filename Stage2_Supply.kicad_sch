@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "12V to 230V Pure Sine Inverter")
-		(date "2026-12-16")
+		(date "2026-12-17")
 		(rev "A")
 	)
 	(lib_symbols

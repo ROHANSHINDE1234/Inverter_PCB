@@ -6,10 +6,155 @@
 	(paper "A4")
 	(title_block
 		(title "12V to 230V Pure Sine Inverter")
-		(date "2026-12-16")
+		(date "2026-12-17")
 		(rev "A")
 	)
 	(lib_symbols)
+	(sheet
+		(at 29.21 63.5)
+		(size 49.53 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4f3b6d03-3eec-4b03-8280-1ddc9d7211d1")
+		(property "Sheetname" "Stage 2 Isolation"
+			(at 30.734 61.976 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Stage2_Isolation.kicad_sch"
+			(at 29.972 101.346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "HIN_A" output
+			(at 78.74 67.31 0)
+			(uuid "d0623e85-592f-4ece-82e4-63474348c49c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LIN_B" output
+			(at 78.74 80.01 0)
+			(uuid "417bada8-8166-4dfa-a29f-3bb8b1927967")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HIN_B" output
+			(at 78.74 74.93 0)
+			(uuid "eb50a1ed-0b45-450f-8709-92957b63e1ad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SD_EN" output
+			(at 78.74 83.82 0)
+			(uuid "b790f0d5-0f59-4945-944e-a76866837b10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LIN_A" output
+			(at 78.74 71.12 0)
+			(uuid "22c1f2af-bcf6-410b-9aad-93f7acbdc32b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LA_CMD" input
+			(at 29.21 74.93 180)
+			(uuid "ad819804-9c74-4b9d-aee6-be9b59b121d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HA_CMD" input
+			(at 29.21 69.85 180)
+			(uuid "f5c8aa6b-d426-4116-a07f-678bce48e349")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HB_CMD" input
+			(at 29.21 80.01 180)
+			(uuid "021a968e-d1bf-4705-84f9-9060266a933d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LB_CMD" input
+			(at 29.21 83.82 180)
+			(uuid "781ef98d-9cc1-4f8d-b42b-10ab63386350")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN_CMD" input
+			(at 29.21 87.63 180)
+			(uuid "42eeb503-5380-4fac-9a1f-f8081b93ecf3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7"
+					(page "3")
+				)
+			)
+		)
+	)
 	(sheet
 		(at 29.21 27.94)
 		(size 49.53 21.59)

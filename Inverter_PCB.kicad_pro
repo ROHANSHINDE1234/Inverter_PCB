@@ -430,7 +430,7 @@
         "uuid": "72565202-2a5d-4265-b7dd-d6755e8512d7"
       }
     ],
-    "used_designators": "C1-5,J1,PS1,R1-2,TP1-3,U1",
+    "used_designators": "C1-14,J1,PS1,R1-12,TP1-8,U1-6",
     "variants": []
   },
   "sheets": [
@@ -441,6 +441,10 @@
     [
       "cc831510-98ef-4652-996c-e23ea3465116",
       "Stage 2 Supply"
+    ],
+    [
+      "4f3b6d03-3eec-4b03-8280-1ddc9d7211d1",
+      "Stage 2 Isolation"
     ]
   ],
   "text_variables": {},
