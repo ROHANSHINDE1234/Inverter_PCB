@@ -2305,7 +2305,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "00e7ab08-db8a-43a6-b352-72df619cdf6e")
-		(property "Reference" "J3"
+		(property "Reference" "J2"
 			(at 254 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2368,6 +2368,12 @@
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/170f5cb4-5ddc-50ef-86d4-9e33f32f6727"
 					(reference "J3")
+					(unit 1)
+				)
+			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -2444,6 +2450,12 @@
 		(instances
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/170f5cb4-5ddc-50ef-86d4-9e33f32f6727"
+					(reference "#PWR1021")
+					(unit 1)
+				)
+			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
 					(reference "#PWR1021")
 					(unit 1)
 				)
@@ -2525,6 +2537,12 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "#PWR1031")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -2538,7 +2556,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0b2b7358-116a-41ff-8403-accf56707848")
-		(property "Reference" "PS1"
+		(property "Reference" "PS2"
 			(at 146.05 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2610,6 +2628,12 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "PS2")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -2624,7 +2648,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "17206f79-86e4-4180-b878-10a422e2b6e8")
-		(property "Reference" "C4"
+		(property "Reference" "C29"
 			(at 176.53 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2689,6 +2713,12 @@
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/170f5cb4-5ddc-50ef-86d4-9e33f32f6727"
 					(reference "C4")
+					(unit 1)
+				)
+			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -2765,6 +2795,12 @@
 		(instances
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/170f5cb4-5ddc-50ef-86d4-9e33f32f6727"
+					(reference "#PWR1025")
+					(unit 1)
+				)
+			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
 					(reference "#PWR1025")
 					(unit 1)
 				)
@@ -2846,6 +2882,12 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "#FLG1004")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -2859,7 +2901,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2ee0073a-8f1e-5c16-86ea-52edb65b33f7")
-		(property "Reference" "TP9"
+		(property "Reference" "TP21"
 			(at 193.04 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2924,6 +2966,12 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "TP21")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -2938,7 +2986,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3055a1a5-c552-406e-a87b-debf2323e3af")
-		(property "Reference" "U2"
+		(property "Reference" "U9"
 			(at 55.88 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3008,6 +3056,12 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "U9")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3022,7 +3076,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "325e9b2c-331a-4504-ae16-3b063ddb3d73")
-		(property "Reference" "R3"
+		(property "Reference" "R26"
 			(at 74.93 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3087,6 +3141,12 @@
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/170f5cb4-5ddc-50ef-86d4-9e33f32f6727"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "R26")
 					(unit 1)
 				)
 			)
@@ -3167,6 +3227,12 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "#PWR1028")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3181,7 +3247,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3c330e03-8c6d-4499-8c66-df43488457d7")
-		(property "Reference" "R6"
+		(property "Reference" "R27"
 			(at 207.01 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3249,6 +3315,12 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "R27")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3263,7 +3335,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "58b7ed72-3a57-498e-9e66-ced0e591489b")
-		(property "Reference" "U3"
+		(property "Reference" "U10"
 			(at 195.58 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3330,6 +3402,12 @@
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/170f5cb4-5ddc-50ef-86d4-9e33f32f6727"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "U10")
 					(unit 1)
 				)
 			)
@@ -3410,6 +3488,12 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "#PWR1033")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3424,7 +3508,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "79ca37aa-1b35-4e0e-906b-637c3050093b")
-		(property "Reference" "C5"
+		(property "Reference" "C30"
 			(at 227.33 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3489,6 +3573,12 @@
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/170f5cb4-5ddc-50ef-86d4-9e33f32f6727"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "C30")
 					(unit 1)
 				)
 			)
@@ -3565,6 +3655,12 @@
 		(instances
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/170f5cb4-5ddc-50ef-86d4-9e33f32f6727"
+					(reference "#PWR1027")
+					(unit 1)
+				)
+			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
 					(reference "#PWR1027")
 					(unit 1)
 				)
@@ -3646,6 +3742,12 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "#PWR1026")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3660,7 +3762,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "90d83777-75d4-4b30-a550-4d54d29a64a3")
-		(property "Reference" "C2"
+		(property "Reference" "C27"
 			(at 36.83 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3725,6 +3827,12 @@
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/170f5cb4-5ddc-50ef-86d4-9e33f32f6727"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -3805,6 +3913,12 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "#PWR1022")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3818,7 +3932,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a25a687d-4d85-50b6-9206-707495e28047")
-		(property "Reference" "TP10"
+		(property "Reference" "TP19"
 			(at 78.74 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3881,6 +3995,12 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "TP19")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -3894,7 +4014,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3b9f43a-66ef-57a9-b20e-c7ab2a7c5671")
-		(property "Reference" "TP7"
+		(property "Reference" "TP23"
 			(at 219.71 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3956,6 +4076,12 @@
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/170f5cb4-5ddc-50ef-86d4-9e33f32f6727"
 					(reference "TP7")
+					(unit 1)
+				)
+			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "TP23")
 					(unit 1)
 				)
 			)
@@ -4032,6 +4158,12 @@
 		(instances
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/170f5cb4-5ddc-50ef-86d4-9e33f32f6727"
+					(reference "#PWR1019")
+					(unit 1)
+				)
+			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
 					(reference "#PWR1019")
 					(unit 1)
 				)
@@ -4113,6 +4245,12 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "#PWR1024")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4186,6 +4324,12 @@
 		(instances
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/170f5cb4-5ddc-50ef-86d4-9e33f32f6727"
+					(reference "#PWR1023")
+					(unit 1)
+				)
+			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
 					(reference "#PWR1023")
 					(unit 1)
 				)
@@ -4267,6 +4411,12 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "#FLG1003")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4280,7 +4430,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bba84ecc-739d-582e-84ce-b39ced42d09f")
-		(property "Reference" "TP11"
+		(property "Reference" "TP20"
 			(at 168.91 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4342,6 +4492,12 @@
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/170f5cb4-5ddc-50ef-86d4-9e33f32f6727"
 					(reference "TP11")
+					(unit 1)
+				)
+			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "TP20")
 					(unit 1)
 				)
 			)
@@ -4422,6 +4578,12 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "#PWR1030")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4435,7 +4597,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cc6f318f-9566-5bb9-b9b9-7798c24ae846")
-		(property "Reference" "TP12"
+		(property "Reference" "TP22"
 			(at 218.44 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4498,6 +4660,12 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "TP22")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4512,7 +4680,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cf05185c-1579-45af-b78b-574d71419df6")
-		(property "Reference" "C3"
+		(property "Reference" "C28"
 			(at 87.63 132.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4580,6 +4748,12 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "C28")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4593,7 +4767,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df8cb845-6c3d-5672-a737-d2f294234122")
-		(property "Reference" "TP8"
+		(property "Reference" "TP24"
 			(at 219.71 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4655,6 +4829,12 @@
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/170f5cb4-5ddc-50ef-86d4-9e33f32f6727"
 					(reference "TP8")
+					(unit 1)
+				)
+			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "TP24")
 					(unit 1)
 				)
 			)
@@ -4735,6 +4915,12 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "#PWR1032")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4749,7 +4935,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e992d4d0-8639-4184-9902-32db37ccd3ce")
-		(property "Reference" "R4"
+		(property "Reference" "R25"
 			(at 67.31 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4814,6 +5000,12 @@
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/170f5cb4-5ddc-50ef-86d4-9e33f32f6727"
 					(reference "R4")
+					(unit 1)
+				)
+			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "R25")
 					(unit 1)
 				)
 			)
@@ -4890,6 +5082,12 @@
 		(instances
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/170f5cb4-5ddc-50ef-86d4-9e33f32f6727"
+					(reference "#PWR1029")
+					(unit 1)
+				)
+			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
 					(reference "#PWR1029")
 					(unit 1)
 				)
@@ -4971,6 +5169,12 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "#PWR1018")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -4985,7 +5189,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f69b28d7-78e1-487d-9eca-9603141a34a2")
-		(property "Reference" "R5"
+		(property "Reference" "R28"
 			(at 214.63 133.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5050,6 +5254,12 @@
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/170f5cb4-5ddc-50ef-86d4-9e33f32f6727"
 					(reference "R5")
+					(unit 1)
+				)
+			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
+					(reference "R28")
 					(unit 1)
 				)
 			)
@@ -5126,6 +5336,12 @@
 		(instances
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/170f5cb4-5ddc-50ef-86d4-9e33f32f6727"
+					(reference "#PWR1020")
+					(unit 1)
+				)
+			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/97d330f3-0b93-45b2-827e-ea67dda3afd7"
 					(reference "#PWR1020")
 					(unit 1)
 				)

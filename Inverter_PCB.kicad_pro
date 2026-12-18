@@ -430,7 +430,7 @@
         "uuid": "72565202-2a5d-4265-b7dd-d6755e8512d7"
       }
     ],
-    "used_designators": "#PWR1118,#PWR1121-1122,C1-26,D1-6,F1,J1-2,L1,PS1,Q1-4,R1-24,TP1-18,U1-8",
+    "used_designators": "#PWR1118,#PWR1121-1122,C1-30,D1-6,F1,J1-2,L1,PS1-2,Q1-4,R1-28,TP1-24,U1-10",
     "variants": []
   },
   "sheets": [
@@ -449,6 +449,10 @@
     [
       "54e73072-928a-438d-a407-7340202459bc",
       "Stage 2 H-Bridge"
+    ],
+    [
+      "97d330f3-0b93-45b2-827e-ea67dda3afd7",
+      "MCU_Supply"
     ]
   ],
   "text_variables": {},

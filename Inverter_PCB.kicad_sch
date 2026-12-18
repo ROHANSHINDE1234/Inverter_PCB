@@ -312,6 +312,52 @@
 		)
 	)
 	(sheet
+		(at 92.71 27.94)
+		(size 45.72 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "97d330f3-0b93-45b2-827e-ea67dda3afd7")
+		(property "Sheetname" "MCU_Supply"
+			(at 92.71 27.2284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU_Supply.kicad_sch"
+			(at 92.71 50.1146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 29.21 27.94)
 		(size 49.53 21.59)
 		(exclude_from_sim no)
