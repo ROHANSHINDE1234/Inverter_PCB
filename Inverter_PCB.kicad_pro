@@ -430,7 +430,7 @@
         "uuid": "72565202-2a5d-4265-b7dd-d6755e8512d7"
       }
     ],
-    "used_designators": "#FLG1003-1004,#PWR1-5,#PWR1018-1019,#PWR1034,#PWR1038-1039,#PWR1044-1050,#PWR1106,#PWR1118,#PWR1121-1122,#PWR1127-1131,A1,C1-40,D1-10,F1-2,J1-2,L1,PS1-2,Q1-7,R1-37,TP1-31,U1-13",
+    "used_designators": "#FLG1003-1004,#PWR1-5,#PWR1018-1019,#PWR1034,#PWR1038-1039,#PWR1044-1051,#PWR1106,#PWR1118,#PWR1121-1122,#PWR1127-1131,A1,C1-46,D1-14,F1-2,J1-3,L1,PS1-2,Q1-7,R1-41,T1,TP1-36,U1-13",
     "variants": []
   },
   "sheets": [
@@ -465,6 +465,10 @@
     [
       "0356760c-84e2-42d9-8abf-be4a6bc7f294",
       "Stage 1 Push-Pull"
+    ],
+    [
+      "2d60dfc4-fe52-4cbf-b27c-67cac6cbe4a7",
+      "Stage 1 Transformer Doubler"
     ]
   ],
   "text_variables": {},
