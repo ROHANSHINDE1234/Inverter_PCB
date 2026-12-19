@@ -12,7 +12,7 @@
 	(lib_symbols)
 	(wire
 		(pts
-			(xy 78.74 67.31) (xy 90.17 67.31)
+			(xy 135.89 76.2) (xy 147.32 76.2)
 		)
 		(stroke
 			(width 0)
@@ -22,7 +22,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 80.01) (xy 90.17 80.01)
+			(xy 135.89 88.9) (xy 147.32 88.9)
 		)
 		(stroke
 			(width 0)
@@ -32,7 +32,17 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 71.12) (xy 90.17 71.12)
+			(xy 69.85 83.82) (xy 86.36 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65788bd3-d8eb-453f-9bc1-cbce239e52cd")
+	)
+	(wire
+		(pts
+			(xy 135.89 80.01) (xy 147.32 80.01)
 		)
 		(stroke
 			(width 0)
@@ -42,7 +52,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 83.82) (xy 90.17 83.82)
+			(xy 135.89 92.71) (xy 147.32 92.71)
 		)
 		(stroke
 			(width 0)
@@ -52,7 +62,7 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 74.93) (xy 90.17 74.93)
+			(xy 135.89 83.82) (xy 147.32 83.82)
 		)
 		(stroke
 			(width 0)
@@ -60,8 +70,48 @@
 		)
 		(uuid "8d1fd16a-249c-4df1-b866-6bd02e8c39bd")
 	)
+	(wire
+		(pts
+			(xy 69.85 78.74) (xy 86.36 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be4c35a9-553d-49dc-8df4-015c7cd59aaf")
+	)
+	(wire
+		(pts
+			(xy 69.85 88.9) (xy 86.36 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbe04dd2-e321-493a-bb13-d71c99265e49")
+	)
+	(wire
+		(pts
+			(xy 69.85 96.52) (xy 86.36 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d606c0f5-ffcb-47ec-8075-6c3a20bac48e")
+	)
+	(wire
+		(pts
+			(xy 69.85 92.71) (xy 86.36 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef60f3a4-ac95-4e01-aba9-b80ceaaf138b")
+	)
 	(sheet
-		(at 29.21 63.5)
+		(at 86.36 72.39)
 		(size 49.53 35.56)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -76,7 +126,7 @@
 		)
 		(uuid "4f3b6d03-3eec-4b03-8280-1ddc9d7211d1")
 		(property "Sheetname" "Stage 2 Isolation"
-			(at 30.734 61.976 0)
+			(at 87.884 70.866 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -87,7 +137,7 @@
 			)
 		)
 		(property "Sheetfile" "Stage2_Isolation.kicad_sch"
-			(at 29.972 101.346 0)
+			(at 87.122 110.236 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -98,7 +148,7 @@
 			)
 		)
 		(pin "HIN_A" output
-			(at 78.74 67.31 0)
+			(at 135.89 76.2 0)
 			(uuid "d0623e85-592f-4ece-82e4-63474348c49c")
 			(effects
 				(font
@@ -108,7 +158,7 @@
 			)
 		)
 		(pin "LIN_B" output
-			(at 78.74 80.01 0)
+			(at 135.89 88.9 0)
 			(uuid "417bada8-8166-4dfa-a29f-3bb8b1927967")
 			(effects
 				(font
@@ -118,7 +168,7 @@
 			)
 		)
 		(pin "HIN_B" output
-			(at 78.74 74.93 0)
+			(at 135.89 83.82 0)
 			(uuid "eb50a1ed-0b45-450f-8709-92957b63e1ad")
 			(effects
 				(font
@@ -128,7 +178,7 @@
 			)
 		)
 		(pin "SD_EN" output
-			(at 78.74 83.82 0)
+			(at 135.89 92.71 0)
 			(uuid "b790f0d5-0f59-4945-944e-a76866837b10")
 			(effects
 				(font
@@ -138,7 +188,7 @@
 			)
 		)
 		(pin "LIN_A" output
-			(at 78.74 71.12 0)
+			(at 135.89 80.01 0)
 			(uuid "22c1f2af-bcf6-410b-9aad-93f7acbdc32b")
 			(effects
 				(font
@@ -148,7 +198,7 @@
 			)
 		)
 		(pin "LA_CMD" input
-			(at 29.21 74.93 180)
+			(at 86.36 83.82 180)
 			(uuid "ad819804-9c74-4b9d-aee6-be9b59b121d6")
 			(effects
 				(font
@@ -158,7 +208,7 @@
 			)
 		)
 		(pin "HA_CMD" input
-			(at 29.21 69.85 180)
+			(at 86.36 78.74 180)
 			(uuid "f5c8aa6b-d426-4116-a07f-678bce48e349")
 			(effects
 				(font
@@ -168,7 +218,7 @@
 			)
 		)
 		(pin "HB_CMD" input
-			(at 29.21 80.01 180)
+			(at 86.36 88.9 180)
 			(uuid "021a968e-d1bf-4705-84f9-9060266a933d")
 			(effects
 				(font
@@ -178,7 +228,7 @@
 			)
 		)
 		(pin "LB_CMD" input
-			(at 29.21 83.82 180)
+			(at 86.36 92.71 180)
 			(uuid "781ef98d-9cc1-4f8d-b42b-10ab63386350")
 			(effects
 				(font
@@ -188,7 +238,7 @@
 			)
 		)
 		(pin "EN_CMD" input
-			(at 29.21 87.63 180)
+			(at 86.36 96.52 180)
 			(uuid "42eeb503-5380-4fac-9a1f-f8081b93ecf3")
 			(effects
 				(font
@@ -206,7 +256,7 @@
 		)
 	)
 	(sheet
-		(at 90.17 63.5)
+		(at 147.32 72.39)
 		(size 48.26 35.56)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -222,7 +272,7 @@
 		)
 		(uuid "54e73072-928a-438d-a407-7340202459bc")
 		(property "Sheetname" "Stage 2 H-Bridge"
-			(at 90.17 62.7884 0)
+			(at 147.32 71.6784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -233,7 +283,7 @@
 			)
 		)
 		(property "Sheetfile" "Stage2_HBridge.kicad_sch"
-			(at 90.17 99.6446 0)
+			(at 147.32 108.5346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -244,7 +294,7 @@
 			)
 		)
 		(pin "LIN_B" input
-			(at 90.17 80.01 180)
+			(at 147.32 88.9 180)
 			(uuid "6efbc8e6-2209-49e0-9ba2-90393644438e")
 			(effects
 				(font
@@ -254,7 +304,7 @@
 			)
 		)
 		(pin "LIN_A" input
-			(at 90.17 71.12 180)
+			(at 147.32 80.01 180)
 			(uuid "bce0c371-25b5-4279-a373-53097fb4b012")
 			(effects
 				(font
@@ -264,7 +314,7 @@
 			)
 		)
 		(pin "HIN_A" input
-			(at 90.17 67.31 180)
+			(at 147.32 76.2 180)
 			(uuid "21cfd688-44bf-4d11-855b-d6d6c2a09c38")
 			(effects
 				(font
@@ -274,7 +324,7 @@
 			)
 		)
 		(pin "HIN_B" input
-			(at 90.17 74.93 180)
+			(at 147.32 83.82 180)
 			(uuid "428c4826-0d29-4ef0-8f6e-f92c5699fb47")
 			(effects
 				(font
@@ -284,7 +334,7 @@
 			)
 		)
 		(pin "SD_EN" input
-			(at 90.17 83.82 180)
+			(at 147.32 92.71 180)
 			(uuid "b3158e23-de45-4998-b1f8-9f261e7cb050")
 			(effects
 				(font
@@ -294,7 +344,7 @@
 			)
 		)
 		(pin "BUS+" input
-			(at 118.11 63.5 90)
+			(at 175.26 72.39 90)
 			(uuid "19686b16-18b0-4cbd-a32d-d50a79d7a1b9")
 			(effects
 				(font
@@ -445,6 +495,122 @@
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7"
 					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 35.56 72.39)
+		(size 34.29 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d9c66ffc-4198-44e7-a372-c8c31becb280")
+		(property "Sheetname" "MCU"
+			(at 35.56 71.6784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 35.56 108.5346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "EN_CMD" output
+			(at 69.85 96.52 0)
+			(uuid "7224d867-82be-42cb-8d46-d83ec69c1c9e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LA_CMD" output
+			(at 69.85 83.82 0)
+			(uuid "16dd4768-7d0c-4f3b-981d-16fcfae47433")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "PP_Q1_CMD" output
+			(at 35.56 83.82 180)
+			(uuid "b0cd8be6-05cb-4aca-98ed-73c6bc7e4221")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PP_Q2_CMD" output
+			(at 35.56 86.36 180)
+			(uuid "019b06b1-e1a5-46c2-98e2-04328a5091a2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HA_CMD" output
+			(at 69.85 78.74 0)
+			(uuid "99fb4f60-1ded-49ee-94a3-6cbb61c367f6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HB_CMD" output
+			(at 69.85 88.9 0)
+			(uuid "9c387a9e-cf97-4512-a439-310511808f88")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LB_CMD" output
+			(at 69.85 92.71 0)
+			(uuid "17fe1071-9476-4ce9-ac3d-e985976b46cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7"
+					(page "7")
 				)
 			)
 		)
