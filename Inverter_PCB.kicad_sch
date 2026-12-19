@@ -312,6 +312,52 @@
 		)
 	)
 	(sheet
+		(at 154.94 27.94)
+		(size 35.56 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "56991f30-df3f-42cd-a74a-0facbe728209")
+		(property "Sheetname" "Power Input"
+			(at 154.94 27.2284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power_Input.kicad_sch"
+			(at 154.94 50.1146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 92.71 27.94)
 		(size 45.72 21.59)
 		(exclude_from_sim no)

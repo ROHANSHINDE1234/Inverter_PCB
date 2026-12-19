@@ -430,7 +430,7 @@
         "uuid": "72565202-2a5d-4265-b7dd-d6755e8512d7"
       }
     ],
-    "used_designators": "#PWR1118,#PWR1121-1122,C1-30,D1-6,F1,J1-2,L1,PS1-2,Q1-4,R1-28,TP1-24,U1-10",
+    "used_designators": "#FLG1003-1004,#PWR1018-1019,#PWR1118,#PWR1121-1122,C1-32,D1-6,F1,J1-2,L1,PS1-2,Q1-4,R1-28,TP1-24,U1-10",
     "variants": []
   },
   "sheets": [
@@ -453,6 +453,10 @@
     [
       "97d330f3-0b93-45b2-827e-ea67dda3afd7",
       "MCU_Supply"
+    ],
+    [
+      "56991f30-df3f-42cd-a74a-0facbe728209",
+      "Power Input"
     ]
   ],
   "text_variables": {},
