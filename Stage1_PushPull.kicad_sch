@@ -478,6 +478,172 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D_TVS"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_TVS"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Bidirectional transient-voltage-suppression diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode TVS thyrector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_TVS_0_1"
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 -1.27) (xy 2.54 1.27) (xy 2.54 -1.27) (xy -2.54 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.508 1.27) (xy 0 1.27) (xy 0 -1.27) (xy -0.508 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_TVS_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -974,6 +1140,584 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Isolator:6N137"
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -4.064 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "6N137"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://docs.broadcom.com/docs/AV02-0940EN"
+				(at -21.59 13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Single High Speed LSTTL/TTL Compatible Optocoupler with enable, dV/dt 1000/us, VCM 10, max 7V VCC, DIP-8"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "High speed optically coupled gates enable"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "DIP*W7.62mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "6N137_0_1"
+				(polyline
+					(pts
+						(xy -5.08 -2.54) (xy -3.937 -2.54) (xy -3.937 2.54) (xy -5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.794 -0.254) (xy -1.717 -1.331) (xy -2.076 -1.152) (xy -1.896 -0.972) (xy -1.717 -1.331)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.794 -1.016) (xy -1.717 -2.093) (xy -2.076 -1.914) (xy -1.896 -1.734) (xy -1.717 -2.093)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -6.35) (xy -2.286 -6.35) (xy -2.286 -4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -5.08) (xy 1.27 -6.35) (xy 0 -6.35) (xy 0 -7.62)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 -2.667) (xy 0.635 -4.445) (xy 0.635 -0.889) (xy 3.175 -2.667)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "6N137_1_1"
+				(rectangle
+					(start -5.08 7.62)
+					(end 5.08 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -4.572 -0.635) (xy -3.302 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.937 -0.635) (xy -4.572 0.635) (xy -3.302 0.635) (xy -3.937 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.286 7.366) (xy -2.286 6.096)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.286 5.08) (xy -2.286 3.81)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.286 2.794) (xy -2.286 1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.286 0.508) (xy -2.286 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.286 -1.778) (xy -2.286 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.905) (xy 0 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -1.905) (xy -0.635 -1.524) (xy 0.508 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -1.905) (xy -1.27 -3.175) (xy 0 -3.175) (xy -0.635 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.635 -3.302) (xy -0.635 -3.683) (xy 0.635 -3.683)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -6.35)
+					(radius 0.127)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy 0 1.27) (xy 0 7.62)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -4.064) (xy 1.27 -6.35) (xy 4.445 -6.35)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 -6.35)
+					(radius 0.127)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.032 -1.397)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.1844 -1.1684) (xy 2.413 -0.889) (xy 2.413 2.54) (xy 5.08 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 -2.667) (xy 4.445 -3.302) (xy 4.445 -6.35)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 -2.667) (xy 3.175 -1.016) (xy 3.683 -1.016) (xy 3.683 -1.397)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 -2.667) (xy 3.175 -4.318) (xy 2.667 -4.318) (xy 2.667 -3.937)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 -2.667) (xy 4.445 -2.032) (xy 4.445 0) (xy 5.08 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.445 -3.302) (xy 4.161 -3.018) (xy 4.047 -3.246) (xy 4.445 -3.302)
+					)
+					(stroke
+						(width 0.127)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin passive line
+					(at -7.62 5.08 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.635 0.635)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 0.635 0.635)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 0.635 0.635)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -5.08 0)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 0.635 0.635)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 0.635 0.635)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "VO"
+						(effects
+							(font
+								(size 0.635 0.635)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 0.635 0.635)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 10.16 270)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 0.635 0.635)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Transistor_FET:IRF3205"
 			(pin_names
 				(hide yes)
@@ -1427,6 +2171,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GNDPWR"
 			(power global)
 			(pin_numbers
@@ -1755,8 +2614,8 @@
 		)
 	)
 	(rectangle
-		(start 34.29 21.59)
-		(end 118.11 73.66)
+		(start 120.65 25.4)
+		(end 204.47 77.47)
 		(stroke
 			(width 0.254)
 			(type dash)
@@ -1768,8 +2627,8 @@
 		(uuid "0cb263ff-ae1b-5ff8-a18c-2baac19fc5e4")
 	)
 	(rectangle
-		(start 119.38 68.58)
-		(end 189.23 118.11)
+		(start 205.74 72.39)
+		(end 275.59 121.92)
 		(stroke
 			(width 0.254)
 			(type dash)
@@ -1781,8 +2640,21 @@
 		(uuid "7bebccf3-abaa-585b-aab2-379261ffd1b4")
 	)
 	(rectangle
-		(start 119.38 21.59)
-		(end 189.23 64.77)
+		(start 16.51 20.32)
+		(end 114.3 116.84)
+		(stroke
+			(width 0.254)
+			(type dash)
+			(color 80 80 80 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "8c9a682a-dc55-4ced-8008-6c666a9da534")
+	)
+	(rectangle
+		(start 205.74 25.4)
+		(end 275.59 68.58)
 		(stroke
 			(width 0.254)
 			(type dash)
@@ -1793,9 +2665,20 @@
 		)
 		(uuid "e6599a1d-1442-531c-9186-4410dc1704b2")
 	)
+	(text "Unidirectional TVS diode."
+		(exclude_from_sim no)
+		(at 260.604 52.07 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "1c7de4ea-7dab-4b74-a7bd-afa9e76ebbd7")
+	)
 	(text "C3  SWITCH B  (Q2)"
 		(exclude_from_sim no)
-		(at 120.65 67.31 0)
+		(at 207.01 71.12 0)
 		(effects
 			(font
 				(size 1.6 1.6)
@@ -1808,7 +2691,7 @@
 	)
 	(text "C1  IR2110 HIGH/LOW SIDE GATE DRIVER"
 		(exclude_from_sim no)
-		(at 34.29 20.32 0)
+		(at 120.65 24.13 0)
 		(effects
 			(font
 				(size 1.6 1.6)
@@ -1819,9 +2702,56 @@
 		)
 		(uuid "3df31461-e4b8-55db-b0de-cf02dd33f9a4")
 	)
+	(text "C0 OPTO ISOLATION - PP_Q1 / PP_Q2 (2 x 6N137)"
+		(exclude_from_sim no)
+		(at 48.514 17.526 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(color 0 0 0 1)
+			)
+		)
+		(uuid "46b6bd2b-75af-4aaa-afd3-e3585b9ddf8d")
+	)
+	(text "HIN and LIN must never be high at the same time - dead time is produced by the Arduino firmware, not by hardware."
+		(exclude_from_sim no)
+		(at 34.29 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 80 80 80 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "866ae709-a417-469e-8bc2-115b7c52bf3f")
+	)
+	(text "Push-pull topology: both sources sit directly on GNDPWR (no current-sense shunt), so IR2110 VS and COM are tied to GNDPWR and D1 feeds VB from +12 V."
+		(exclude_from_sim no)
+		(at 34.29 132.715 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 80 80 80 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "a268679d-930c-4bdc-abc5-c60f7811ab05")
+	)
+	(text "HIN / LIN come straight from the 6N137 outputs (U1 / U4, Interface and Isolation sheet) into U5 - no latch, comparator or inverter stage."
+		(exclude_from_sim no)
+		(at 34.29 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(color 80 80 80 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "c5573abc-5d11-4fdd-9e5b-1cd37ac9eef0")
+	)
 	(text "C2  SWITCH A  (Q1)"
 		(exclude_from_sim no)
-		(at 120.65 20.32 0)
+		(at 207.01 24.13 0)
 		(effects
 			(font
 				(size 1.6 1.6)
@@ -1833,74 +2763,190 @@
 		(uuid "cceb9942-2eb4-58e2-81b3-1e7ef4976e06")
 	)
 	(junction
-		(at 163.83 73.66)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0acf3386-b6db-5ced-9f49-fe5ed99a32c8")
-	)
-	(junction
-		(at 73.66 63.5)
+		(at 160.02 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0ad37499-afd5-48a5-b355-992542b5d849")
 	)
 	(junction
-		(at 132.08 43.18)
+		(at 66.04 29.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0eca5c24-4aab-49ba-92e5-f27cd0a31b9f")
+	)
+	(junction
+		(at 240.03 53.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2413a1fe-8b73-4a8f-931a-fd18fc7850f0")
+	)
+	(junction
+		(at 76.2 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "34df82a2-9076-4af6-8d65-e1b220f51c2a")
+	)
+	(junction
+		(at 218.44 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3814ab9d-0835-540a-813d-e3bf6da7c5df")
 	)
 	(junction
-		(at 73.66 30.48)
+		(at 83.82 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "40523942-0fa7-4821-96d0-471b82c64869")
+	)
+	(junction
+		(at 160.02 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "50e834f0-c84b-49cb-8548-19e9ab0d180e")
 	)
 	(junction
-		(at 138.43 86.36)
+		(at 76.2 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6aff263f-33c2-47e7-ade8-123da882d27f")
+	)
+	(junction
+		(at 101.6 44.45)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7954db50-b2e1-4cfd-a6a2-ff4c82849cc7")
+	)
+	(junction
+		(at 224.79 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "861714a0-de36-5b79-a03e-5c2b18f8737d")
 	)
 	(junction
-		(at 132.08 86.36)
+		(at 83.82 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "897a18b7-22a6-4bd3-b580-6a8285be0a12")
+	)
+	(junction
+		(at 218.44 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8d29d347-e1c0-534f-8bf3-76c34a1e4411")
 	)
 	(junction
-		(at 138.43 43.18)
+		(at 224.79 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a0d99728-4fad-5acc-86e4-aa2db9ea5eae")
 	)
 	(junction
-		(at 95.25 53.34)
+		(at 181.61 57.15)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ab502542-8e55-43fe-b8d5-6e60e1b0f446")
 	)
 	(junction
-		(at 86.36 40.64)
+		(at 240.03 40.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b5dfd815-829c-45c4-81ac-ecdb06957a05")
+	)
+	(junction
+		(at 66.04 34.29)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b608d271-ba57-4530-bd63-857d94d13105")
+	)
+	(junction
+		(at 66.04 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bf854bf9-2f3f-4db2-a391-95b0cd789cc8")
+	)
+	(junction
+		(at 172.72 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c63853fc-24f5-54e9-bd02-8afa3a03b1ae")
 	)
 	(junction
-		(at 71.12 66.04)
+		(at 157.48 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c79ad786-2cde-5923-a257-198630e3adc1")
 	)
 	(junction
-		(at 163.83 30.48)
+		(at 101.6 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cde5426e-5a7c-4779-be2f-94590f8828e7")
+	)
+	(junction
+		(at 240.03 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d028ffd5-63fc-4727-b80c-7d7148250163")
+	)
+	(junction
+		(at 250.19 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d047ab25-aa96-52f8-8357-4d0289841415")
 	)
+	(junction
+		(at 250.19 80.01)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d28e9d78-840e-4322-8c25-9435f66a5731")
+	)
+	(junction
+		(at 66.04 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "dbf599f9-ebda-404f-a8e0-c2a5f94f2836")
+	)
+	(junction
+		(at 240.03 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ded7ca41-33ad-4272-a128-21d4b0163de6")
+	)
+	(junction
+		(at 190.5 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e5b1576b-e43c-46d0-9bbf-9c58c770ee09")
+	)
+	(no_connect
+		(at 58.42 93.98)
+		(uuid "6034cdee-df51-4310-b7ab-03e6b164ae73")
+	)
+	(no_connect
+		(at 58.42 39.37)
+		(uuid "7807a085-9eaf-493a-8a97-bd68de119faf")
+	)
+	(no_connect
+		(at 58.42 49.53)
+		(uuid "c438939b-afcb-450a-a3b7-b1a3402f9b5f")
+	)
+	(no_connect
+		(at 58.42 83.82)
+		(uuid "d847dd74-e2d7-4510-a8ac-30091a811540")
+	)
 	(wire
 		(pts
-			(xy 97.79 63.5) (xy 104.14 63.5)
+			(xy 50.8 46.99) (xy 50.8 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "002a4311-cc7a-40ef-85d4-d81d8b7a9bbe")
+	)
+	(wire
+		(pts
+			(xy 184.15 67.31) (xy 190.5 67.31)
 		)
 		(stroke
 			(width 0)
@@ -1910,7 +2956,27 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 60.96) (xy 110.49 63.5)
+			(xy 73.66 41.91) (xy 76.2 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02dcdd80-f935-46c4-bb48-fd7478255dfc")
+	)
+	(wire
+		(pts
+			(xy 50.8 91.44) (xy 50.8 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "04843838-77ed-418f-af12-94ac39448a97")
+	)
+	(wire
+		(pts
+			(xy 196.85 64.77) (xy 196.85 67.31)
 		)
 		(stroke
 			(width 0)
@@ -1920,7 +2986,17 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 30.48) (xy 173.99 30.48)
+			(xy 101.6 88.9) (xy 101.6 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0af18677-ecb9-4c7f-a147-d9a5445b25a1")
+	)
+	(wire
+		(pts
+			(xy 240.03 34.29) (xy 260.35 34.29)
 		)
 		(stroke
 			(width 0)
@@ -1930,7 +3006,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 50.8) (xy 83.82 50.8)
+			(xy 167.64 54.61) (xy 170.18 54.61)
 		)
 		(stroke
 			(width 0)
@@ -1940,7 +3016,27 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 66.04) (xy 71.12 66.04)
+			(xy 66.04 69.85) (xy 68.58 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17747bb3-62b9-45dd-963b-738ecf1c1b83")
+	)
+	(wire
+		(pts
+			(xy 247.65 53.34) (xy 240.03 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18bc8296-4062-4858-8357-10996e397610")
+	)
+	(wire
+		(pts
+			(xy 160.02 69.85) (xy 157.48 69.85)
 		)
 		(stroke
 			(width 0)
@@ -1950,7 +3046,17 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 104.14) (xy 153.67 109.22)
+			(xy 83.82 86.36) (xy 83.82 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1abd88cb-983b-4f62-9594-8c8391e4cd0b")
+	)
+	(wire
+		(pts
+			(xy 240.03 95.25) (xy 240.03 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1958,9 +3064,20 @@
 		)
 		(uuid "1ea8446c-5756-4fe4-b0fc-1d095a1515c1")
 	)
+	(bus
+		(pts
+			(xy 63.5 26.67) (xy 63.5 114.3)
+		)
+		(stroke
+			(width 0.4)
+			(type dash_dot)
+			(color 255 0 0 1)
+		)
+		(uuid "22cb311b-e35a-4966-aaf7-7114c97ed945")
+	)
 	(wire
 		(pts
-			(xy 95.25 53.34) (xy 97.79 53.34)
+			(xy 181.61 57.15) (xy 184.15 57.15)
 		)
 		(stroke
 			(width 0)
@@ -1970,7 +3087,67 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 50.8) (xy 83.82 63.5)
+			(xy 101.6 44.45) (xy 138.43 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d6fc398-74ed-48a4-85a3-6c4075b5972e")
+	)
+	(wire
+		(pts
+			(xy 240.03 96.52) (xy 240.03 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3092162f-b2fa-48fc-ae69-782245b9ea66")
+	)
+	(wire
+		(pts
+			(xy 101.6 88.9) (xy 120.65 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30f56b8c-ec38-40d4-98d3-4429cdd24732")
+	)
+	(wire
+		(pts
+			(xy 31.75 86.36) (xy 36.83 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "327a4d05-7225-43be-bc58-b781ba50872b")
+	)
+	(wire
+		(pts
+			(xy 66.04 34.29) (xy 76.2 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "362ccb76-456e-49b4-af7c-3897c1da12dc")
+	)
+	(wire
+		(pts
+			(xy 247.65 43.18) (xy 247.65 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "368ffefe-0fd3-4009-a8c3-67a829c7ddc0")
+	)
+	(wire
+		(pts
+			(xy 170.18 54.61) (xy 170.18 67.31)
 		)
 		(stroke
 			(width 0)
@@ -1980,7 +3157,17 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 96.52) (xy 138.43 101.6)
+			(xy 247.65 86.36) (xy 247.65 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3815f201-1212-490f-870c-25def00de403")
+	)
+	(wire
+		(pts
+			(xy 224.79 100.33) (xy 224.79 105.41)
 		)
 		(stroke
 			(width 0)
@@ -1990,7 +3177,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 27.94) (xy 73.66 30.48)
+			(xy 160.02 31.75) (xy 160.02 34.29)
 		)
 		(stroke
 			(width 0)
@@ -2000,7 +3187,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 60.96) (xy 71.12 68.58)
+			(xy 157.48 64.77) (xy 157.48 72.39)
 		)
 		(stroke
 			(width 0)
@@ -2010,7 +3197,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 38.1) (xy 153.67 30.48)
+			(xy 240.03 41.91) (xy 240.03 40.64)
 		)
 		(stroke
 			(width 0)
@@ -2020,7 +3207,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 53.34) (xy 95.25 53.34)
+			(xy 167.64 57.15) (xy 181.61 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2030,17 +3217,37 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 93.98) (xy 153.67 96.52)
+			(xy 138.43 44.45) (xy 138.43 52.07)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4470ed07-5805-44e1-8893-3eb1703891c1")
+		(uuid "3f1a0222-90a5-4d24-9fd4-d4e12a57ee38")
 	)
 	(wire
 		(pts
-			(xy 110.49 53.34) (xy 110.49 50.8)
+			(xy 120.65 88.9) (xy 120.65 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40c64f08-0bd6-4fe0-add2-e2dc77f096a0")
+	)
+	(wire
+		(pts
+			(xy 66.04 69.85) (xy 66.04 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47d08e3a-af65-4475-8b5e-3ac89c5eb2e3")
+	)
+	(wire
+		(pts
+			(xy 196.85 57.15) (xy 196.85 54.61)
 		)
 		(stroke
 			(width 0)
@@ -2050,7 +3257,17 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 43.18) (xy 119.38 43.18)
+			(xy 58.42 91.44) (xy 50.8 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ef7dbf5-69da-4863-a8e6-1b479a38685c")
+	)
+	(wire
+		(pts
+			(xy 167.64 46.99) (xy 205.74 46.99)
 		)
 		(stroke
 			(width 0)
@@ -2060,7 +3277,17 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 86.36) (xy 119.38 86.36)
+			(xy 58.42 46.99) (xy 50.8 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "513725a0-9bee-4b09-9ed7-61be393d9ea9")
+	)
+	(wire
+		(pts
+			(xy 176.53 90.17) (xy 205.74 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2070,7 +3297,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 55.88) (xy 90.17 86.36)
+			(xy 176.53 59.69) (xy 176.53 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2080,7 +3307,7 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 38.1) (xy 63.5 40.64)
+			(xy 149.86 41.91) (xy 149.86 44.45)
 		)
 		(stroke
 			(width 0)
@@ -2090,7 +3317,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 53.34) (xy 58.42 55.88)
+			(xy 144.78 57.15) (xy 144.78 59.69)
 		)
 		(stroke
 			(width 0)
@@ -2100,7 +3327,27 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 73.66) (xy 173.99 73.66)
+			(xy 138.43 52.07) (xy 152.4 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62d4fea1-5d89-46d5-aead-19577d3db59c")
+	)
+	(wire
+		(pts
+			(xy 101.6 100.33) (xy 101.6 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64f768de-efac-4a87-8329-eb54999d39b9")
+	)
+	(wire
+		(pts
+			(xy 240.03 80.01) (xy 250.19 80.01)
 		)
 		(stroke
 			(width 0)
@@ -2110,7 +3357,57 @@
 	)
 	(wire
 		(pts
-			(xy 66.04 53.34) (xy 58.42 53.34)
+			(xy 101.6 48.26) (xy 101.6 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65259d16-c53c-467c-ac74-c36001735702")
+	)
+	(wire
+		(pts
+			(xy 101.6 55.88) (xy 101.6 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66935490-f665-4f66-963a-a6dd3a7c9e57")
+	)
+	(wire
+		(pts
+			(xy 66.04 76.2) (xy 76.2 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6986b47b-2b80-43cb-84cc-84d87e2cbb7b")
+	)
+	(wire
+		(pts
+			(xy 30.48 41.91) (xy 36.83 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a9f5ae3-9f63-40a4-87bd-9a0d11bd104d")
+	)
+	(wire
+		(pts
+			(xy 73.66 88.9) (xy 83.82 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ed90a81-960f-45c1-83f5-e5af4c55ad34")
+	)
+	(wire
+		(pts
+			(xy 152.4 57.15) (xy 144.78 57.15)
 		)
 		(stroke
 			(width 0)
@@ -2120,7 +3417,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 43.18) (xy 146.05 43.18)
+			(xy 213.36 46.99) (xy 232.41 46.99)
 		)
 		(stroke
 			(width 0)
@@ -2130,7 +3427,47 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 60.96) (xy 97.79 63.5)
+			(xy 66.04 68.58) (xy 66.04 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72496431-ec1d-41cb-adec-e72ddf44ee0a")
+	)
+	(wire
+		(pts
+			(xy 66.04 29.21) (xy 66.04 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78cf3208-c2f0-4336-9ca0-0c09aa4076b5")
+	)
+	(wire
+		(pts
+			(xy 66.04 99.06) (xy 66.04 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c160088-c78e-4cfb-acbf-3d2f9b032a89")
+	)
+	(wire
+		(pts
+			(xy 240.03 96.52) (xy 247.65 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80eea79b-6e01-458d-a36b-066acdfdfce1")
+	)
+	(wire
+		(pts
+			(xy 184.15 64.77) (xy 184.15 67.31)
 		)
 		(stroke
 			(width 0)
@@ -2140,7 +3477,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 81.28) (xy 153.67 73.66)
+			(xy 240.03 85.09) (xy 240.03 83.82)
 		)
 		(stroke
 			(width 0)
@@ -2150,7 +3487,17 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 88.9) (xy 138.43 86.36)
+			(xy 66.04 54.61) (xy 66.04 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83ce7e19-5b19-4b4e-b569-ce4ae5a9ea24")
+	)
+	(wire
+		(pts
+			(xy 224.79 92.71) (xy 224.79 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2160,7 +3507,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 86.36) (xy 146.05 86.36)
+			(xy 213.36 90.17) (xy 232.41 90.17)
 		)
 		(stroke
 			(width 0)
@@ -2170,7 +3517,17 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 45.72) (xy 138.43 43.18)
+			(xy 44.45 41.91) (xy 58.42 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "891ee798-f060-4270-b128-e05c35390cf5")
+	)
+	(wire
+		(pts
+			(xy 224.79 49.53) (xy 224.79 46.99)
 		)
 		(stroke
 			(width 0)
@@ -2180,7 +3537,7 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 63.5) (xy 73.66 63.5)
+			(xy 170.18 67.31) (xy 160.02 67.31)
 		)
 		(stroke
 			(width 0)
@@ -2190,7 +3547,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 60.96) (xy 73.66 63.5)
+			(xy 160.02 64.77) (xy 160.02 67.31)
 		)
 		(stroke
 			(width 0)
@@ -2200,7 +3557,17 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 30.48) (xy 63.5 30.48)
+			(xy 247.65 93.98) (xy 247.65 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97860873-945d-41b0-9acf-4cbfd5e6f5dd")
+	)
+	(wire
+		(pts
+			(xy 160.02 34.29) (xy 149.86 34.29)
 		)
 		(stroke
 			(width 0)
@@ -2210,7 +3577,17 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 63.5) (xy 73.66 66.04)
+			(xy 44.45 86.36) (xy 58.42 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b1ac6bc-820f-4a72-886f-d22559640a76")
+	)
+	(wire
+		(pts
+			(xy 160.02 67.31) (xy 160.02 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2220,7 +3597,27 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 55.88) (xy 90.17 55.88)
+			(xy 240.03 83.82) (xy 240.03 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9f736d88-5aa1-43f1-b53b-fe95eaa88c54")
+	)
+	(wire
+		(pts
+			(xy 83.82 44.45) (xy 101.6 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fb8cacf-c0ed-40b0-9178-e39f8f180d57")
+	)
+	(wire
+		(pts
+			(xy 167.64 59.69) (xy 176.53 59.69)
 		)
 		(stroke
 			(width 0)
@@ -2230,7 +3627,27 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 35.56) (xy 73.66 30.48)
+			(xy 240.03 40.64) (xy 240.03 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a013dd5b-b73e-4130-bfd5-3913ee5d212f")
+	)
+	(wire
+		(pts
+			(xy 82.55 30.48) (xy 82.55 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a27a534b-c197-4eb6-be97-47e441155faf")
+	)
+	(wire
+		(pts
+			(xy 160.02 39.37) (xy 160.02 34.29)
 		)
 		(stroke
 			(width 0)
@@ -2240,7 +3657,17 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 53.34) (xy 138.43 58.42)
+			(xy 250.19 80.01) (xy 260.35 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad14caf7-91fd-47c1-a9b4-ef7d9f7e74a4")
+	)
+	(wire
+		(pts
+			(xy 224.79 57.15) (xy 224.79 62.23)
 		)
 		(stroke
 			(width 0)
@@ -2250,7 +3677,37 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 48.26) (xy 153.67 50.8)
+			(xy 83.82 41.91) (xy 83.82 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b0502d04-f6e9-4a19-a615-5aba02efec72")
+	)
+	(wire
+		(pts
+			(xy 83.82 76.2) (xy 83.82 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3f27a82-be68-4fb3-9f01-180d8809c37e")
+	)
+	(wire
+		(pts
+			(xy 240.03 53.34) (xy 240.03 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5019be0-146e-4e70-b3f2-e622af2d66b9")
+	)
+	(wire
+		(pts
+			(xy 240.03 52.07) (xy 240.03 53.34)
 		)
 		(stroke
 			(width 0)
@@ -2260,7 +3717,27 @@
 	)
 	(wire
 		(pts
-			(xy 100.33 40.64) (xy 107.95 40.64)
+			(xy 76.2 69.85) (xy 80.01 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5be1c94-06b6-4cf0-9790-499b6b4b286e")
+	)
+	(wire
+		(pts
+			(xy 82.55 29.21) (xy 78.74 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c643a676-d5e4-46b7-a333-973b16d4c435")
+	)
+	(wire
+		(pts
+			(xy 186.69 44.45) (xy 194.31 44.45)
 		)
 		(stroke
 			(width 0)
@@ -2270,7 +3747,17 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 40.64) (xy 107.95 33.02)
+			(xy 76.2 76.2) (xy 83.82 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cd8d778d-a943-47b4-82ad-39c019bf8719")
+	)
+	(wire
+		(pts
+			(xy 194.31 44.45) (xy 194.31 36.83)
 		)
 		(stroke
 			(width 0)
@@ -2280,7 +3767,17 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 63.5) (xy 104.14 63.5)
+			(xy 76.2 86.36) (xy 76.2 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce236214-c2ae-4d03-9c3b-939ebd8c117f")
+	)
+	(wire
+		(pts
+			(xy 196.85 67.31) (xy 190.5 67.31)
 		)
 		(stroke
 			(width 0)
@@ -2290,7 +3787,17 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 40.64) (xy 92.71 40.64)
+			(xy 240.03 83.82) (xy 247.65 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1ef2d96-b977-4b68-bfcf-ab0f65d36f40")
+	)
+	(wire
+		(pts
+			(xy 172.72 44.45) (xy 179.07 44.45)
 		)
 		(stroke
 			(width 0)
@@ -2300,7 +3807,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 40.64) (xy 86.36 40.64)
+			(xy 167.64 44.45) (xy 172.72 44.45)
 		)
 		(stroke
 			(width 0)
@@ -2310,16 +3817,126 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 91.44) (xy 153.67 93.98)
+			(xy 247.65 50.8) (xy 247.65 53.34)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fa449a13-472f-4411-be46-00c507486394")
+		(uuid "dd04801b-b1ed-4998-a8cb-63b98dde0822")
+	)
+	(wire
+		(pts
+			(xy 66.04 29.21) (xy 71.12 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dff1e65c-edea-4516-9976-47dd2162246f")
+	)
+	(wire
+		(pts
+			(xy 250.19 78.74) (xy 250.19 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e63e176a-3a3f-451b-90c9-27a77b1cf2db")
+	)
+	(wire
+		(pts
+			(xy 76.2 41.91) (xy 76.2 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eb707a64-b41f-4067-9a47-d5ee33bfc02a")
+	)
+	(wire
+		(pts
+			(xy 83.82 88.9) (xy 101.6 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec3c03b0-3d85-427f-8637-375c7b455ff3")
+	)
+	(wire
+		(pts
+			(xy 66.04 25.4) (xy 66.04 29.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ece78c99-0bd7-4fef-b15a-81338145c416")
+	)
+	(wire
+		(pts
+			(xy 66.04 78.74) (xy 66.04 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2d51e07-1166-4b4b-a79a-2a5b37fe2636")
+	)
+	(wire
+		(pts
+			(xy 73.66 44.45) (xy 83.82 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2f75e34-ab2e-4d3a-81ea-cd4de12a8d42")
+	)
+	(wire
+		(pts
+			(xy 73.66 86.36) (xy 76.2 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f34b42a5-4dbd-4a84-a93e-3595989b9b72")
+	)
+	(wire
+		(pts
+			(xy 120.65 54.61) (xy 152.4 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f403e8d4-e17a-463b-924d-94018690359c")
+	)
+	(wire
+		(pts
+			(xy 76.2 34.29) (xy 83.82 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f43e5661-78ad-4627-b092-56bfbefc2204")
+	)
+	(wire
+		(pts
+			(xy 240.03 40.64) (xy 247.65 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f83644f1-55bf-4926-9a8b-05c7d8ffe83f")
 	)
 	(label "VB"
-		(at 90.17 40.64 0)
+		(at 176.53 44.45 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2329,7 +3946,7 @@
 		(uuid "226091ed-081f-4ff7-aac7-3caeb76b483b")
 	)
 	(label "VB"
-		(at 110.49 50.8 180)
+		(at 196.85 54.61 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2338,9 +3955,20 @@
 		)
 		(uuid "84e0990b-2ec2-4fb6-9907-90753b6324bd")
 	)
+	(hierarchical_label "PP_Q2_CMD"
+		(shape input)
+		(at 31.75 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "29d2ef4a-f48a-4115-ba91-da99948f1d9d")
+	)
 	(hierarchical_label "SW_A"
 		(shape output)
-		(at 173.99 30.48 0)
+		(at 260.35 34.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2351,7 +3979,7 @@
 	)
 	(hierarchical_label "SW_B"
 		(shape output)
-		(at 173.99 73.66 0)
+		(at 260.35 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2360,9 +3988,20 @@
 		)
 		(uuid "aaa8c987-98f4-509c-96d9-39bef7316cf2")
 	)
+	(hierarchical_label "PP_Q1_CMD"
+		(shape input)
+		(at 30.48 41.91 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d657dafb-8093-44ed-bee4-922b8baf1613")
+	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 107.95 33.02 0)
+		(at 194.31 36.83 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2372,7 +4011,7 @@
 		(dnp no)
 		(uuid "030052e4-c11a-54e1-bcac-0fa19a84da18")
 		(property "Reference" "#PWR1037"
-			(at 107.95 25.4 0)
+			(at 194.31 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2383,7 +4022,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 107.95 29.21 0)
+			(at 194.31 33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2393,7 +4032,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 107.95 33.02 0)
+			(at 194.31 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2404,7 +4043,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 107.95 33.02 0)
+			(at 194.31 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2415,7 +4054,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 107.95 33.02 0)
+			(at 194.31 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2435,11 +4074,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR1037")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 97.79 57.15 0)
+		(at 184.15 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2448,8 +4093,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06cba756-3c22-4a0d-8ab7-e2c4e285a24a")
-		(property "Reference" "C9"
-			(at 100.33 55.88 0)
+		(property "Reference" "C34"
+			(at 186.69 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2460,7 +4105,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 100.33 58.42 0)
+			(at 186.69 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2471,7 +4116,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 97.79 57.15 0)
+			(at 184.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2482,7 +4127,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 97.79 57.15 0)
+			(at 184.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2493,7 +4138,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 97.79 57.15 0)
+			(at 184.15 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2516,11 +4161,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "C34")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
-		(lib_id "power:GNDPWR")
-		(at 138.43 101.6 0)
+		(lib_id "Device:D_TVS")
+		(at 247.65 90.17 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2528,30 +4179,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "21fa5058-011c-54b9-b4d1-e15b1f0743a7")
-		(property "Reference" "#PWR1042"
-			(at 138.43 109.22 0)
-			(hide yes)
+		(fields_autoplaced yes)
+		(uuid "08b73c72-f4b0-41f2-8579-4de22cfc88a9")
+		(property "Reference" "D10"
+			(at 250.19 88.8999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "GNDPWR"
-			(at 138.43 106.05 0)
+		(property "Value" "P6KE39CA"
+			(at 250.19 91.4399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 138.43 101.6 0)
+			(at 247.65 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2562,7 +4215,87 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 101.6 0)
+			(at 247.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 247.65 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "87a8e72b-98df-4e32-8acf-43007a9468cd")
+		)
+		(pin "2"
+			(uuid "ba653046-42eb-4f25-8974-ab56fe14e7f3")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 224.79 105.41 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "21fa5058-011c-54b9-b4d1-e15b1f0743a7")
+		(property "Reference" "#PWR1042"
+			(at 224.79 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 224.79 109.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 224.79 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2573,7 +4306,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 138.43 101.6 0)
+			(at 224.79 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2593,11 +4326,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR1042")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "power:GNDPWR")
-		(at 71.12 68.58 0)
+		(at 157.48 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2607,7 +4346,7 @@
 		(dnp no)
 		(uuid "23cb5fbe-df3a-517c-915b-e5c90d13f700")
 		(property "Reference" "#PWR1036"
-			(at 71.12 76.2 0)
+			(at 157.48 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2618,7 +4357,7 @@
 			)
 		)
 		(property "Value" "GNDPWR"
-			(at 71.12 73.03 0)
+			(at 157.48 76.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2628,7 +4367,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 71.12 68.58 0)
+			(at 157.48 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2639,7 +4378,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 68.58 0)
+			(at 157.48 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2650,7 +4389,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 71.12 68.58 0)
+			(at 157.48 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2670,11 +4409,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR1036")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "power:GNDPWR")
-		(at 104.14 63.5 0)
+		(at 190.5 67.31 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2684,7 +4429,7 @@
 		(dnp no)
 		(uuid "2ad72a2f-bdd8-4da6-aa5c-7db0ceab85d2")
 		(property "Reference" "#PWR01074"
-			(at 104.14 71.12 0)
+			(at 190.5 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2695,7 +4440,7 @@
 			)
 		)
 		(property "Value" "GNDPWR"
-			(at 104.14 67.95 0)
+			(at 190.5 71.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2705,7 +4450,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 104.14 63.5 0)
+			(at 190.5 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2716,7 +4461,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 63.5 0)
+			(at 190.5 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2727,7 +4472,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 104.14 63.5 0)
+			(at 190.5 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2747,11 +4492,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR01074")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 123.19 43.18 90)
+		(lib_id "Device:D_TVS")
+		(at 247.65 46.99 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2759,29 +4510,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "45495b95-1009-4af1-abf4-8e5ddbdfc0c5")
-		(property "Reference" "R9"
-			(at 123.19 40.894 90)
+		(fields_autoplaced yes)
+		(uuid "2d393e85-8c20-455b-8b22-d9b9c01eee6c")
+		(property "Reference" "D9"
+			(at 250.19 45.7199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "10"
-			(at 123.19 45.466 90)
+		(property "Value" "P6KE39CA"
+			(at 250.19 48.2599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 43.18 0)
+			(at 247.65 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2792,7 +4546,163 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 43.18 0)
+			(at 247.65 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
+			(at 247.65 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7f77f38b-52d6-46f7-8ee2-e09242043612")
+		)
+		(pin "2"
+			(uuid "7654e5c0-0591-405f-b912-089420599d2a")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 66.04 104.14 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "39c26446-cdaa-4f99-9bbe-c818b8d69d81")
+		(property "Reference" "#PWR01047"
+			(at 66.04 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 66.04 108.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 66.04 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5643514d-a05b-415b-815c-d5765736ced9")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR01047")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 209.55 46.99 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "45495b95-1009-4af1-abf4-8e5ddbdfc0c5")
+		(property "Reference" "R30"
+			(at 209.55 44.704 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10"
+			(at 209.55 49.276 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 209.55 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2803,7 +4713,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 123.19 43.18 0)
+			(at 209.55 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2826,11 +4736,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "R30")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 123.19 86.36 90)
+		(lib_id "power:+5V")
+		(at 66.04 68.58 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2838,9 +4754,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "53552e2b-bf65-40c3-be10-dfeac3519492")
-		(property "Reference" "R10"
-			(at 123.19 84.074 90)
+		(uuid "4d7c6b92-b301-450e-aff4-d9f4325d8e82")
+		(property "Reference" "#PWR01038"
+			(at 66.04 60.96 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2849,8 +4766,8 @@
 				)
 			)
 		)
-		(property "Value" "10"
-			(at 123.19 89.154 90)
+		(property "Value" "+5V"
+			(at 66.04 64.77 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2860,7 +4777,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 86.36 0)
+			(at 66.04 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2871,7 +4788,160 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 86.36 0)
+			(at 66.04 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 66.04 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7f2692bc-0563-4b23-9f92-30ea55434683")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR01038")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 101.6 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4e2aa6bc-e888-4d5e-a266-e7bcecf43ac0")
+		(property "Reference" "#PWR01048"
+			(at 101.6 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 101.6 107.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 101.6 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "03d7f2c7-8c58-4566-a5b6-69e8b84ef7ea")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR01048")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 209.55 90.17 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "53552e2b-bf65-40c3-be10-dfeac3519492")
+		(property "Reference" "R31"
+			(at 209.55 87.884 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10"
+			(at 209.55 92.964 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 209.55 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 209.55 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2882,7 +4952,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 123.19 86.36 0)
+			(at 209.55 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2905,11 +4975,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "R31")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 138.43 92.71 0)
+		(at 224.79 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2919,8 +4995,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "573777b3-0bee-4eed-81a4-e1c1205f893f")
-		(property "Reference" "R12"
-			(at 142.24 91.44 0)
+		(property "Reference" "R33"
+			(at 228.6 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2931,7 +5007,7 @@
 			)
 		)
 		(property "Value" "10000"
-			(at 142.24 93.98 0)
+			(at 228.6 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2942,7 +5018,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 138.43 92.71 0)
+			(at 224.79 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2953,7 +5029,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 92.71 0)
+			(at 224.79 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2964,7 +5040,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 138.43 92.71 0)
+			(at 224.79 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2987,11 +5063,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "R33")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 132.08 43.18 0)
+		(lib_id "power:GNDPWR")
+		(at 82.55 30.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2999,9 +5081,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5e2e6d7b-c267-571f-b661-55bf18c96037")
-		(property "Reference" "TP15"
-			(at 132.08 36.83 0)
+		(uuid "5bd17f2b-b435-4177-8ce3-296b3cbe6661")
+		(property "Reference" "#PWR01049"
+			(at 82.55 38.1 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3010,8 +5093,8 @@
 				)
 			)
 		)
-		(property "Value" "Q1_GATE"
-			(at 132.08 39.37 0)
+		(property "Value" "GNDPWR"
+			(at 88.138 32.766 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3021,7 +5104,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 43.18 0)
+			(at 82.55 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3032,7 +5115,83 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 43.18 0)
+			(at 82.55 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 82.55 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "211105c5-7cdb-48e2-a8be-b1774e24f935")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR01049")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 218.44 46.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5e2e6d7b-c267-571f-b661-55bf18c96037")
+		(property "Reference" "TP26"
+			(at 218.44 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Q1_GATE"
+			(at 218.44 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3043,7 +5202,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 132.08 43.18 0)
+			(at 218.44 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3063,11 +5222,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "TP26")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 110.49 57.15 0)
+		(at 196.85 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3076,8 +5241,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "621387cd-4482-496f-afab-d828db02499d")
-		(property "Reference" "C13"
-			(at 113.03 55.88 0)
+		(property "Reference" "C35"
+			(at 199.39 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3088,7 +5253,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 113.03 58.42 0)
+			(at 199.39 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3099,7 +5264,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 110.49 57.15 0)
+			(at 196.85 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3110,7 +5275,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 110.49 57.15 0)
+			(at 196.85 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3121,7 +5286,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 110.49 57.15 0)
+			(at 196.85 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3144,11 +5309,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "C35")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "Transistor_FET:IRF3205")
-		(at 151.13 86.36 0)
+		(at 237.49 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3156,10 +5327,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "6531dba7-dc4c-49ef-8ed3-7126ecc442ab")
-		(property "Reference" "Q2"
-			(at 160.02 80.01 0)
+		(property "Reference" "Q7"
+			(at 231.14 81.788 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3170,7 +5340,7 @@
 			)
 		)
 		(property "Value" "IRF3205"
-			(at 160.02 82.55 0)
+			(at 231.14 84.328 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3181,7 +5351,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 151.13 86.36 0)
+			(at 237.49 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3194,7 +5364,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.irf.com/product-info/datasheets/data/irf3205.pdf"
-			(at 151.13 86.36 0)
+			(at 237.49 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3206,7 +5376,7 @@
 			)
 		)
 		(property "Description" "110A Id, 55V Vds, Single N-Channel HEXFET Power MOSFET, 8mOhm Ron, TO-220AB"
-			(at 151.13 86.36 0)
+			(at 237.49 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3232,11 +5402,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "Q7")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 73.66 27.94 0)
+		(at 160.02 31.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3246,7 +5422,7 @@
 		(dnp no)
 		(uuid "67afc5ad-2f72-5995-a311-4b6d60bb1ae0")
 		(property "Reference" "#PWR1035"
-			(at 73.66 20.32 0)
+			(at 160.02 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3257,7 +5433,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 73.66 24.13 0)
+			(at 160.02 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3267,7 +5443,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 73.66 27.94 0)
+			(at 160.02 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3278,7 +5454,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 73.66 27.94 0)
+			(at 160.02 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3289,7 +5465,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 73.66 27.94 0)
+			(at 160.02 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3309,11 +5485,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR1035")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
-		(lib_id "power:GNDPWR")
-		(at 153.67 58.42 0)
+		(lib_id "Isolator:6N137")
+		(at 66.04 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3321,9 +5503,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "8478ca13-e4a1-5b2e-855c-b03bcf6673fc")
-		(property "Reference" "#PWR1041"
-			(at 153.67 66.04 0)
+		(uuid "6b5213d3-68b9-4d81-a86d-0dfb13e620ff")
+		(property "Reference" "U12"
+			(at 62.23 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "6N137"
+			(at 62.23 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+			(at 66.04 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3333,8 +5537,9 @@
 				)
 			)
 		)
-		(property "Value" "GNDPWR"
-			(at 153.67 62.87 0)
+		(property "Datasheet" "https://docs.broadcom.com/docs/AV02-0940EN"
+			(at 66.04 44.45 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3343,8 +5548,107 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 153.67 58.42 0)
+		(property "Description" "Single High Speed LSTTL/TTL Compatible Optocoupler with enable, dV/dt 1000/us, VCM 10, max 7V VCC, DIP-8"
+			(at 66.04 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "10 Mb/s opto, 5 kV isolation, DIP-8"
+			(at 66.04 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "HA_CMD isolation"
+			(at 66.04 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "baba1a4d-690d-403b-92a5-7c05cb213314")
+		)
+		(pin "2"
+			(uuid "c96e89a3-71a5-4dce-a009-3f84aed9cc4e")
+		)
+		(pin "3"
+			(uuid "593f912d-fd89-42a5-9aaa-d138d735cda1")
+		)
+		(pin "4"
+			(uuid "0f2b8ec4-45a8-48e5-bb7e-8362afb9e80d")
+		)
+		(pin "5"
+			(uuid "82b09621-6bd4-490c-8d8b-23afd3519405")
+		)
+		(pin "6"
+			(uuid "e8e8ea63-0fa0-47b7-8759-edfe6cd16d7c")
+		)
+		(pin "7"
+			(uuid "f37b64f5-ef65-4692-a773-a3d8bdc95ae3")
+		)
+		(pin "8"
+			(uuid "8b9083c5-9061-4622-bfa8-7c7973f93218")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "U12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 101.6 52.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6c312f5b-1d83-476e-b634-08cd93d29bcf")
+		(property "Reference" "C37"
+			(at 104.14 50.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "15p"
+			(at 104.14 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+			(at 101.6 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3355,7 +5659,109 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 58.42 0)
+			(at 101.6 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 101.6 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "50 V X7R ceramic"
+			(at 101.6 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "HIN_A opto output filter to BUS- (as Phase 1 C1 / C6)"
+			(at 101.6 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "30e0b3e8-afa3-45fa-9cbb-c5aa313e652e")
+		)
+		(pin "2"
+			(uuid "9fd2047c-a720-4a7f-b417-a265307b7f71")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "C37")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 80.01 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "733785bc-13f5-4556-8686-68e65dcf5be7")
+		(property "Reference" "#PWR01050"
+			(at 80.01 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 80.01 74.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 80.01 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3366,7 +5772,84 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 153.67 58.42 0)
+			(at 80.01 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4fbb5ce8-4fa8-4b52-a792-0f7ba4feefe6")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR01050")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 240.03 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8478ca13-e4a1-5b2e-855c-b03bcf6673fc")
+		(property "Reference" "#PWR1041"
+			(at 240.03 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 240.03 66.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 240.03 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 240.03 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 240.03 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3386,11 +5869,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR1041")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
-		(lib_id "Device:D")
-		(at 96.52 40.64 0)
+		(lib_id "Isolator:6N137")
+		(at 66.04 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3398,10 +5887,32 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8a9c5712-1dc6-44fa-bacf-2ed182d3066d")
-		(property "Reference" "D1"
-			(at 96.52 36.83 0)
+		(uuid "892c1c00-77bc-4749-a243-2a846f6b8af0")
+		(property "Reference" "U13"
+			(at 62.23 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "6N137"
+			(at 62.23 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+			(at 66.04 88.9 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3410,8 +5921,9 @@
 				)
 			)
 		)
-		(property "Value" "D"
-			(at 96.52 44.45 0)
+		(property "Datasheet" "https://docs.broadcom.com/docs/AV02-0940EN"
+			(at 66.04 88.9 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3420,8 +5932,106 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
-			(at 96.52 40.64 0)
+		(property "Description" "Single High Speed LSTTL/TTL Compatible Optocoupler with enable, dV/dt 1000/us, VCM 10, max 7V VCC, DIP-8"
+			(at 66.04 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "10 Mb/s opto, 5 kV isolation, DIP-8"
+			(at 66.04 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "HA_CMD isolation"
+			(at 66.04 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0de5420-d21f-4c8e-a554-6961341cbadf")
+		)
+		(pin "2"
+			(uuid "21ac9307-a01a-40cc-a1fb-6879bc38c472")
+		)
+		(pin "3"
+			(uuid "25ff446b-b8be-438d-8c8d-b8fa702efa2c")
+		)
+		(pin "4"
+			(uuid "7fa8bdce-fcbc-4631-a964-f053a1e5f971")
+		)
+		(pin "5"
+			(uuid "2bf202b2-a055-4772-b374-5d83b1029ec4")
+		)
+		(pin "6"
+			(uuid "969c7c86-76ea-496c-b395-740b951fc7c5")
+		)
+		(pin "7"
+			(uuid "28ba6986-6709-4e0b-9b58-ff83c67711d5")
+		)
+		(pin "8"
+			(uuid "b5a90cf7-97b1-4b05-aee3-a55fdb564092")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "U13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 66.04 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "896f821e-24e2-469e-ab60-47d5953ab46e")
+		(property "Reference" "#PWR01044"
+			(at 66.04 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 65.786 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3432,7 +6042,84 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 96.52 40.64 0)
+			(at 66.04 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 66.04 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "da440b8f-2d59-4dcb-a4a6-cac9e610c4c7")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR01044")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 182.88 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8a9c5712-1dc6-44fa-bacf-2ed182d3066d")
+		(property "Reference" "D8"
+			(at 182.88 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D"
+			(at 182.88 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+			(at 182.88 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 182.88 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3443,7 +6130,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 96.52 40.64 0)
+			(at 182.88 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3454,7 +6141,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 96.52 40.64 0)
+			(at 182.88 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3465,7 +6152,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 96.52 40.64 0)
+			(at 182.88 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3488,11 +6175,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "D8")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 138.43 49.53 0)
+		(lib_id "power:GNDPWR")
+		(at 101.6 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3500,32 +6193,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "9d76d824-661f-4910-862b-224c43ca5b10")
-		(property "Reference" "R11"
-			(at 142.24 48.26 0)
+		(uuid "91c47a1e-fc9b-4333-a0ea-021045c84f72")
+		(property "Reference" "#PWR01045"
+			(at 101.6 66.04 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "10000"
-			(at 142.24 50.8 0)
+		(property "Value" "GNDPWR"
+			(at 100.838 62.738 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 138.43 49.53 0)
+		(property "Footprint" ""
+			(at 101.6 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3536,7 +6227,86 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 49.53 0)
+			(at 101.6 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
+			(at 101.6 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2d3d47ce-9385-41e0-ba71-cb83ea244ebc")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR01045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 224.79 53.34 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9d76d824-661f-4910-862b-224c43ca5b10")
+		(property "Reference" "R32"
+			(at 228.6 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10000"
+			(at 228.6 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+			(at 224.79 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3547,7 +6317,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 138.43 49.53 0)
+			(at 224.79 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3570,11 +6340,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "R32")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "power:GNDPWR")
-		(at 153.67 109.22 0)
+		(at 240.03 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3584,7 +6360,7 @@
 		(dnp no)
 		(uuid "a655e580-4968-5a3b-8827-94f2a5e4ed0f")
 		(property "Reference" "#PWR1043"
-			(at 153.67 116.84 0)
+			(at 240.03 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3595,7 +6371,7 @@
 			)
 		)
 		(property "Value" "GNDPWR"
-			(at 153.67 113.67 0)
+			(at 240.03 117.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3605,7 +6381,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 153.67 109.22 0)
+			(at 240.03 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3616,7 +6392,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 109.22 0)
+			(at 240.03 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3627,7 +6403,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 153.67 109.22 0)
+			(at 240.03 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3647,11 +6423,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR1043")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 163.83 30.48 0)
+		(at 250.19 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3661,8 +6443,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b5119a01-1a1d-47c4-b22f-fb43e5fc9c23")
-		(property "Reference" "TP3"
-			(at 163.83 24.13 0)
+		(property "Reference" "TP28"
+			(at 250.19 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3672,7 +6454,7 @@
 			)
 		)
 		(property "Value" "Transformer_pin1"
-			(at 163.83 26.67 0)
+			(at 250.19 30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3682,7 +6464,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 163.83 30.48 0)
+			(at 250.19 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3693,7 +6475,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 30.48 0)
+			(at 250.19 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3704,7 +6486,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 163.83 30.48 0)
+			(at 250.19 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3724,11 +6506,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "TP28")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
-		(lib_id "power:GNDPWR")
-		(at 138.43 58.42 0)
+		(lib_id "Device:C")
+		(at 101.6 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3736,30 +6524,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "d1072f39-b02a-5e7d-bd5d-c4cf94096e2b")
-		(property "Reference" "#PWR1040"
-			(at 138.43 66.04 0)
-			(hide yes)
+		(uuid "bd0fbeec-a80f-4c40-9c6c-66c94cd91744")
+		(property "Reference" "C39"
+			(at 104.14 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GNDPWR"
-			(at 138.43 62.87 0)
+		(property "Value" "15p"
+			(at 104.14 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 138.43 58.42 0)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+			(at 101.6 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3770,7 +6559,186 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 58.42 0)
+			(at 101.6 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 101.6 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "50 V X7R ceramic"
+			(at 101.6 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "HIN_A opto output filter to BUS- (as Phase 1 C1 / C6)"
+			(at 101.6 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a75e1c1f-d15f-4645-9b52-0496c5672513")
+		)
+		(pin "2"
+			(uuid "8e76e597-d1f6-47b8-b010-ad26ee6d3222")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "C39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 66.04 25.4 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c256d441-cd25-4eb8-abee-df182e1c9df9")
+		(property "Reference" "#PWR01034"
+			(at 66.04 17.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 66.04 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 66.04 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 66.04 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 66.04 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "39613eed-bbc8-482c-bef2-4e15bee61e04")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR01034")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 224.79 62.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d1072f39-b02a-5e7d-bd5d-c4cf94096e2b")
+		(property "Reference" "#PWR1040"
+			(at 224.79 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 224.79 66.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 224.79 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 224.79 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3781,7 +6749,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 138.43 58.42 0)
+			(at 224.79 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3801,11 +6769,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR1040")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 63.5 34.29 0)
+		(at 149.86 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3814,8 +6788,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d3d72aa0-033c-47a3-acf0-e22dd9d97155")
-		(property "Reference" "C8"
-			(at 66.04 33.02 0)
+		(property "Reference" "C33"
+			(at 152.4 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3826,7 +6800,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 66.04 35.56 0)
+			(at 152.4 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3837,7 +6811,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 63.5 34.29 0)
+			(at 149.86 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3848,7 +6822,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 34.29 0)
+			(at 149.86 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3859,7 +6833,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 63.5 34.29 0)
+			(at 149.86 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3882,11 +6856,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "C33")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 86.36 40.64 0)
+		(at 172.72 44.45 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3895,8 +6875,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "daf6fa43-9021-5eea-a32e-480fbba07abf")
-		(property "Reference" "TP17"
-			(at 86.36 34.29 0)
+		(property "Reference" "TP25"
+			(at 172.72 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3906,7 +6886,7 @@
 			)
 		)
 		(property "Value" "VB_BOOT"
-			(at 86.36 36.83 0)
+			(at 172.72 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3916,7 +6896,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 86.36 40.64 0)
+			(at 172.72 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3927,7 +6907,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 40.64 0)
+			(at 172.72 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3938,7 +6918,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 86.36 40.64 0)
+			(at 172.72 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3958,11 +6938,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "TP25")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 132.08 86.36 0)
+		(lib_id "Device:C")
+		(at 72.39 69.85 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3970,29 +6956,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "de0c94d5-1cdd-58ee-8481-10d2b0dd4c45")
-		(property "Reference" "TP16"
-			(at 132.08 80.01 0)
+		(uuid "db8fcd4d-38f3-4354-ad47-dbf3e81242d0")
+		(property "Reference" "C38"
+			(at 74.93 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "Q2_GATE"
-			(at 132.08 82.55 0)
+		(property "Value" "0.1uF"
+			(at 75.184 74.168 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 132.08 86.36 0)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+			(at 72.39 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4003,7 +6991,108 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 86.36 0)
+			(at 72.39 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 72.39 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "50 V X7R ceramic"
+			(at 72.39 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "U11 pin 8-5 bypass, at the IC"
+			(at 72.39 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "683d5223-6cb2-488e-908d-cde1dade05d3")
+		)
+		(pin "2"
+			(uuid "e22f5e89-06bf-455a-8834-fdf71905b57f")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "C38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 218.44 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "de0c94d5-1cdd-58ee-8481-10d2b0dd4c45")
+		(property "Reference" "TP27"
+			(at 218.44 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Q2_GATE"
+			(at 218.44 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 218.44 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4014,7 +7103,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 132.08 86.36 0)
+			(at 218.44 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4034,11 +7123,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "TP27")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 163.83 73.66 0)
+		(at 250.19 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4046,10 +7141,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e2da7bc4-e804-4732-87b9-030ff84fcda7")
-		(property "Reference" "TP4"
-			(at 163.83 67.31 0)
+		(property "Reference" "TP29"
+			(at 247.396 76.962 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4059,7 +7153,7 @@
 			)
 		)
 		(property "Value" "Transformer_pin2"
-			(at 163.83 69.85 0)
+			(at 250.19 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4069,7 +7163,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 163.83 73.66 0)
+			(at 250.19 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4080,7 +7174,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 73.66 0)
+			(at 250.19 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4091,7 +7185,7 @@
 			)
 		)
 		(property "Description" "test point"
-			(at 163.83 73.66 0)
+			(at 250.19 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4111,11 +7205,120 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "TP29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 83.82 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e34381f1-d089-41e2-856c-fb3e807ccca3")
+		(property "Reference" "R37"
+			(at 86.36 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 86.36 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 83.82 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 83.82 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "1 % 0.25 W"
+			(at 83.82 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "HIN_A output pull-up"
+			(at 83.82 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e96973b1-e525-4786-ac49-d2868a0afe59")
+		)
+		(pin "2"
+			(uuid "270c04c1-52d3-41d7-bf02-ad7cc8e0dbad")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "R37")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "Driver_FET:IR2110")
-		(at 73.66 48.26 0)
+		(at 160.02 52.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4124,8 +7327,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e5560048-d70b-4bbe-a4d4-45b6b46a8fe4")
-		(property "Reference" "U5"
-			(at 60.96 35.56 0)
+		(property "Reference" "U11"
+			(at 147.32 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4136,7 +7339,7 @@
 			)
 		)
 		(property "Value" "IR2110"
-			(at 60.96 38.1 0)
+			(at 147.32 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4147,7 +7350,7 @@
 			)
 		)
 		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
-			(at 73.66 48.26 0)
+			(at 160.02 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4159,7 +7362,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.infineon.com/dgdl/ir2110.pdf?fileId=5546d462533600a4015355c80333167e"
-			(at 73.66 48.26 0)
+			(at 160.02 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4170,7 +7373,7 @@
 			)
 		)
 		(property "Description" "High and Low Side Driver, 500V, 2.0/2.0A, PDIP-14"
-			(at 73.66 48.26 0)
+			(at 160.02 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4229,11 +7432,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "U11")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "power:GNDPWR")
-		(at 58.42 55.88 0)
+		(at 144.78 59.69 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4243,7 +7452,7 @@
 		(dnp no)
 		(uuid "ea5b380a-5f13-4674-8cea-029801cd9d55")
 		(property "Reference" "#PWR01075"
-			(at 58.42 63.5 0)
+			(at 144.78 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4254,7 +7463,7 @@
 			)
 		)
 		(property "Value" "GNDPWR"
-			(at 58.42 60.33 0)
+			(at 144.78 64.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4264,7 +7473,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 55.88 0)
+			(at 144.78 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4275,7 +7484,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 55.88 0)
+			(at 144.78 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4286,7 +7495,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 58.42 55.88 0)
+			(at 144.78 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4306,11 +7515,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR01075")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "Transistor_FET:IRF3205")
-		(at 151.13 43.18 0)
+		(at 237.49 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4318,10 +7533,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ed8958e3-9f2d-4e65-b8fc-9a7dc0999e2a")
-		(property "Reference" "Q1"
-			(at 160.02 36.83 0)
+		(property "Reference" "Q6"
+			(at 229.87 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4332,7 +7546,7 @@
 			)
 		)
 		(property "Value" "IRF3205"
-			(at 160.02 39.37 0)
+			(at 229.87 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4343,7 +7557,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 151.13 43.18 0)
+			(at 237.49 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4356,7 +7570,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.irf.com/product-info/datasheets/data/irf3205.pdf"
-			(at 151.13 43.18 0)
+			(at 237.49 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4368,7 +7582,7 @@
 			)
 		)
 		(property "Description" "110A Id, 55V Vds, Single N-Channel HEXFET Power MOSFET, 8mOhm Ron, TO-220AB"
-			(at 151.13 43.18 0)
+			(at 237.49 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4394,11 +7608,17 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "Q6")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 95.25 53.34 0)
+		(at 181.61 57.15 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4408,7 +7628,7 @@
 		(dnp no)
 		(uuid "eeee9e4f-d192-4bc6-9011-6543b2c5e4fb")
 		(property "Reference" "#PWR01073"
-			(at 95.25 45.72 0)
+			(at 181.61 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4419,7 +7639,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 95.25 49.53 0)
+			(at 181.61 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4429,7 +7649,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 95.25 53.34 0)
+			(at 181.61 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4440,7 +7660,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 95.25 53.34 0)
+			(at 181.61 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4451,7 +7671,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 95.25 53.34 0)
+			(at 181.61 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4471,22 +7691,27 @@
 					(unit 1)
 				)
 			)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR01073")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
-		(lib_id "power:GNDPWR")
-		(at 63.5 40.64 0)
+		(lib_id "Device:R")
+		(at 40.64 41.91 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
-		(on_board no)
-		(in_pos_files no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
 		(dnp no)
-		(uuid "f5d6c93b-e186-47b9-b10c-dbfefca432c9")
-		(property "Reference" "#PWR01072"
-			(at 63.5 48.26 0)
-			(hide yes)
+		(uuid "efae54d2-144e-4385-9934-27474cc5cadc")
+		(property "Reference" "R34"
+			(at 40.64 39.37 270)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4495,8 +7720,8 @@
 				)
 			)
 		)
-		(property "Value" "GNDPWR"
-			(at 63.5 45.09 0)
+		(property "Value" "270"
+			(at 40.64 44.45 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4505,8 +7730,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 63.5 40.64 0)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 40.64 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4517,7 +7742,212 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 40.64 0)
+			(at 40.64 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 40.64 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "1 % 0.25 W"
+			(at 40.64 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "HA_CMD LED series resistor"
+			(at 40.64 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c3f109f9-7ca3-4485-8f05-798af668da01")
+		)
+		(pin "2"
+			(uuid "32ae87af-a2a6-430e-bff8-e428b1c79357")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 83.82 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f0a327f7-1e0c-43de-83c4-d494e80d583e")
+		(property "Reference" "R35"
+			(at 86.36 36.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 86.36 39.37 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 83.82 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 83.82 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 83.82 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "1 % 0.25 W"
+			(at 83.82 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "HIN_A output pull-up"
+			(at 83.82 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5a7b30cc-f5f6-4184-b63e-42c9a68e4a86")
+		)
+		(pin "2"
+			(uuid "5605966f-a7be-43dd-8349-b19138a0b467")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "R35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GNDPWR")
+		(at 149.86 44.45 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "f5d6c93b-e186-47b9-b10c-dbfefca432c9")
+		(property "Reference" "#PWR01072"
+			(at 149.86 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GNDPWR"
+			(at 149.86 48.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 149.86 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4528,7 +7958,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 63.5 40.64 0)
+			(at 149.86 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4548,104 +7978,372 @@
 					(unit 1)
 				)
 			)
-		)
-	)
-	(wire
-		(pts
-			(xy 44.45 48.26) (xy 66.04 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "975fb78c-4e39-4c31-a1c9-1b69e20a9093")
-	)
-	(wire
-		(pts
-			(xy 44.45 50.8) (xy 66.04 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4599994e-27da-4ea7-b1b3-3dcc36197173")
-	)
-	(hierarchical_label "HIN"
-		(shape input)
-		(at 44.45 48.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR01072")
+					(unit 1)
+				)
 			)
-			(justify right)
 		)
-		(uuid "e47bccea-b5dd-4d40-92dc-7104e07eb7b4")
 	)
-	(hierarchical_label "LIN"
-		(shape input)
-		(at 44.45 50.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "bb7c7302-f0fa-420c-b84d-9ad98b05c54d")
-	)
-	(wire
-		(pts
-			(xy 153.67 50.8) (xy 153.67 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1bea584a-c8a9-4bae-bf11-e603d5ebdce5")
-	)
-	(wire
-		(pts
-			(xy 153.67 96.52) (xy 153.67 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9d3a96c0-7bb1-44b1-8317-1d98e4aa3d9b")
-	)
-	(text "HIN / LIN come straight from the 6N137 outputs (U1 / U4, Interface and Isolation sheet) into U5 - no latch, comparator or inverter stage."
+	(symbol
+		(lib_id "Device:R")
+		(at 40.64 86.36 90)
+		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
-		(at 34.29 128.27 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 80 80 80 1)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f6fdc7ef-25ee-4710-9207-45198acd7798")
+		(property "Reference" "R36"
+			(at 40.64 83.82 270)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify left bottom)
 		)
-		(uuid "c5573abc-5d11-4fdd-9e5b-1cd37ac9eef0")
+		(property "Value" "270"
+			(at 40.64 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 40.64 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 40.64 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "1 % 0.25 W"
+			(at 40.64 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "HA_CMD LED series resistor"
+			(at 40.64 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a9ccdff1-0c25-44b6-a1d3-30858b625624")
+		)
+		(pin "2"
+			(uuid "c7ca7103-84e9-4d2f-8bd7-dcf9f65421da")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
 	)
-	(text "Push-pull topology: both sources sit directly on GNDPWR (no current-sense shunt), so IR2110 VS and COM are tied to GNDPWR and D1 feeds VB from +12 V."
+	(symbol
+		(lib_id "Device:C")
+		(at 74.93 29.21 90)
+		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
-		(at 34.29 132.715 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 80 80 80 1)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f936fca7-65c7-4b18-bd76-4c534413a7c0")
+		(property "Reference" "C36"
+			(at 77.47 25.4 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
-			(justify left bottom)
 		)
-		(uuid "a268679d-930c-4bdc-abc5-c60f7811ab05")
+		(property "Value" "0.1uF"
+			(at 77.978 32.766 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+			(at 74.93 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 74.93 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 74.93 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Rating" "50 V X7R ceramic"
+			(at 74.93 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "U11 pin 8-5 bypass, at the IC"
+			(at 74.93 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41671bbf-e7f5-4b2b-abfe-9b3c5a617b2b")
+		)
+		(pin "2"
+			(uuid "7249e039-ba5c-4816-9835-c9c88b6dbe89")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "C36")
+					(unit 1)
+				)
+			)
+		)
 	)
-	(text "HIN and LIN must never be high at the same time - dead time is produced by the Arduino firmware, not by hardware."
+	(symbol
+		(lib_id "power:GND")
+		(at 50.8 57.15 0)
+		(unit 1)
+		(body_style 1)
 		(exclude_from_sim no)
-		(at 34.29 137.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-				(color 80 80 80 1)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fa55da85-d5cc-498c-8f5d-b509cbb263ea")
+		(property "Reference" "#PWR04"
+			(at 50.8 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
-			(justify left bottom)
 		)
-		(uuid "866ae709-a417-469e-8bc2-115b7c52bf3f")
+		(property "Value" "GND"
+			(at 50.8 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 50.8 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a427df77-42ae-4124-8ccb-3de4277669ed")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 50.8 102.87 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "fbf7eb13-a531-4710-a533-b8b3282a688c")
+		(property "Reference" "#PWR05"
+			(at 50.8 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 50.8 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 50.8 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e9df4ca2-1af8-4ec2-8ab1-a09527aa62ba")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/0356760c-84e2-42d9-8abf-be4a6bc7f294"
+					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
 	)
 )
