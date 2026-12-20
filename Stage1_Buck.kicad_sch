@@ -5,8 +5,8 @@
 	(uuid "dc1d5841-0959-46b7-873f-93b21ae415fd")
 	(paper "A4")
 	(title_block
-		(title "Push-Pull DC/AC Inverter - Arduino Shield")
-		(date "2026-11-14")
+		(title "12V to 230V Inverter (Using STM32)")
+		(date "2026-12-20")
 		(rev "A")
 	)
 	(lib_symbols
@@ -159,8 +159,8 @@
 					)
 				)
 			)
-			(property "Footprint" ""
-				(at 0 0 0)
+			(property "Footprint" "Inverter_PCB:LM2596_HW411_Module_PinSocket"
+				(at -0.508 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -754,7 +754,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "612b0871-8eaa-4947-b1c7-a468b4d3dc6b")
-		(property "Reference" "#PWR01001"
+		(property "Reference" "#PWR0501"
 			(at 24.13 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -814,7 +814,7 @@
 		(instances
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/d63b83a4-a8d5-43ad-be19-01672584d69f"
-					(reference "#PWR01001")
+					(reference "#PWR0501")
 					(unit 1)
 				)
 			)
@@ -832,7 +832,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8922cd20-0b9a-4ef9-8287-b68b6021073d")
-		(property "Reference" "#PWR01003"
+		(property "Reference" "#PWR0503"
 			(at 73.66 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -892,7 +892,7 @@
 		(instances
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/d63b83a4-a8d5-43ad-be19-01672584d69f"
-					(reference "#PWR01003")
+					(reference "#PWR0503")
 					(unit 1)
 				)
 			)
@@ -910,7 +910,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ada7e627-d1fb-4edd-9790-8c66a1ce5c59")
-		(property "Reference" "A1001"
+		(property "Reference" "A501"
 			(at 58.42 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -930,8 +930,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 58.42 45.72 0)
+		(property "Footprint" "Inverter_PCB:LM2596_HW411_Module_PinSocket"
+			(at 57.912 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -978,7 +978,7 @@
 		(instances
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/d63b83a4-a8d5-43ad-be19-01672584d69f"
-					(reference "A1001")
+					(reference "A501")
 					(unit 1)
 				)
 			)
@@ -996,7 +996,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b27841cd-6629-4663-a0d9-7aa3101b3e41")
-		(property "Reference" "TP1001"
+		(property "Reference" "TP501"
 			(at 74.93 37.3379 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1057,7 +1057,7 @@
 		(instances
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/d63b83a4-a8d5-43ad-be19-01672584d69f"
-					(reference "TP1001")
+					(reference "TP501")
 					(unit 1)
 				)
 			)
@@ -1075,7 +1075,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec5e61ba-ed4a-4f5f-889d-3bb444931733")
-		(property "Reference" "#PWR01002"
+		(property "Reference" "#PWR0502"
 			(at 41.91 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -1135,7 +1135,7 @@
 		(instances
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/d63b83a4-a8d5-43ad-be19-01672584d69f"
-					(reference "#PWR01002")
+					(reference "#PWR0502")
 					(unit 1)
 				)
 			)

@@ -5,8 +5,8 @@
 	(uuid "72565202-2a5d-4265-b7dd-d6755e8512d7")
 	(paper "A4")
 	(title_block
-		(title "Push-Pull DC/AC Inverter - Arduino Shield")
-		(date "2026-11-14")
+		(title "12V to 230V Inverter (Using STM32)")
+		(date "2026-12-20")
 		(rev "A")
 	)
 	(lib_symbols)
@@ -321,7 +321,7 @@
 		(instances
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7"
-					(page "8")
+					(page "6")
 				)
 			)
 		)
@@ -407,7 +407,7 @@
 		(instances
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7"
-					(page "9")
+					(page "7")
 				)
 			)
 		)
@@ -552,7 +552,7 @@
 		(instances
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7"
-					(page "3")
+					(page "9")
 				)
 			)
 		)
@@ -658,7 +658,7 @@
 		(instances
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7"
-					(page "4")
+					(page "10")
 				)
 			)
 		)
@@ -704,7 +704,7 @@
 		(instances
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7"
-					(page "6")
+					(page "2")
 				)
 			)
 		)
@@ -750,7 +750,7 @@
 		(instances
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7"
-					(page "5")
+					(page "3")
 				)
 			)
 		)
@@ -796,7 +796,7 @@
 		(instances
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7"
-					(page "2")
+					(page "8")
 				)
 			)
 		)
@@ -852,7 +852,7 @@
 		(instances
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7"
-					(page "10")
+					(page "5")
 				)
 			)
 		)
@@ -968,7 +968,7 @@
 		(instances
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7"
-					(page "7")
+					(page "4")
 				)
 			)
 		)

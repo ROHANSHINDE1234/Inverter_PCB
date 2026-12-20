@@ -5,8 +5,8 @@
 	(uuid "69c836e5-fbac-41f3-8f40-59e2f0b3e350")
 	(paper "A4")
 	(title_block
-		(title "Push-Pull DC/AC Inverter - Arduino Shield")
-		(date "2026-11-14")
+		(title "12V to 230V Inverter (Using STM32)")
+		(date "2026-12-20")
 		(rev "A")
 	)
 	(lib_symbols
@@ -1984,7 +1984,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "08b41d10-3443-43f3-9ddf-b835cb18c106")
-		(property "Reference" "TP203"
+		(property "Reference" "TP803"
 			(at 200.025 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2073,7 +2073,7 @@
 			)
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
-					(reference "TP203")
+					(reference "TP803")
 					(unit 1)
 				)
 			)
@@ -2090,7 +2090,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "0ce2b591-a584-4255-828e-5be272dd36fd")
-		(property "Reference" "#PWR0205"
+		(property "Reference" "#PWR0805"
 			(at 175.26 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2156,7 +2156,7 @@
 			)
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
-					(reference "#PWR0205")
+					(reference "#PWR0805")
 					(unit 1)
 				)
 			)
@@ -2173,7 +2173,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1d378862-2249-4c7f-a22e-515752251124")
-		(property "Reference" "C205"
+		(property "Reference" "C805"
 			(at 193.04 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2265,7 +2265,7 @@
 			)
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
-					(reference "C205")
+					(reference "C805")
 					(unit 1)
 				)
 			)
@@ -2282,7 +2282,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2071a559-5536-47e3-a7c3-8b8193af4a75")
-		(property "Reference" "TP202"
+		(property "Reference" "TP802"
 			(at 126.365 106.68 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2371,7 +2371,7 @@
 			)
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
-					(reference "TP202")
+					(reference "TP802")
 					(unit 1)
 				)
 			)
@@ -2388,7 +2388,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "3a96bba7-e6d0-42c3-8b52-101ba84abbec")
-		(property "Reference" "#PWR0204"
+		(property "Reference" "#PWR0804"
 			(at 111.76 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -2454,7 +2454,7 @@
 			)
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
-					(reference "#PWR0204")
+					(reference "#PWR0804")
 					(unit 1)
 				)
 			)
@@ -2471,7 +2471,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "56aad853-4b9c-4689-b01e-9c63f10a2d26")
-		(property "Reference" "PS201"
+		(property "Reference" "PS801"
 			(at 73.66 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2569,7 +2569,7 @@
 			)
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
-					(reference "PS201")
+					(reference "PS801")
 					(unit 1)
 				)
 			)
@@ -2586,7 +2586,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "9d5c54ef-b670-4cc1-ad62-1fce7b662739")
-		(property "Reference" "#PWR0203"
+		(property "Reference" "#PWR0803"
 			(at 111.76 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -2652,7 +2652,7 @@
 			)
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
-					(reference "#PWR0203")
+					(reference "#PWR0803")
 					(unit 1)
 				)
 			)
@@ -2669,7 +2669,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9ddeb136-5060-4b72-a809-47071f9ec3df")
-		(property "Reference" "U201"
+		(property "Reference" "U801"
 			(at 157.48 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2762,7 +2762,7 @@
 			)
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
-					(reference "U201")
+					(reference "U801")
 					(unit 1)
 				)
 			)
@@ -2779,7 +2779,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e0e47bc-a6a3-408c-8560-8fd03a6da101")
-		(property "Reference" "C204"
+		(property "Reference" "C804"
 			(at 182.88 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2871,7 +2871,7 @@
 			)
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
-					(reference "C204")
+					(reference "C804")
 					(unit 1)
 				)
 			)
@@ -2888,7 +2888,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a9c17c02-5e84-48ef-9ddc-01a495b43ad4")
-		(property "Reference" "C203"
+		(property "Reference" "C803"
 			(at 144.78 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2980,7 +2980,7 @@
 			)
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
-					(reference "C203")
+					(reference "C803")
 					(unit 1)
 				)
 			)
@@ -2997,7 +2997,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cb8bac52-7612-4243-aae9-8c38b2bb8374")
-		(property "Reference" "R202"
+		(property "Reference" "R802"
 			(at 172.72 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3089,7 +3089,7 @@
 			)
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
-					(reference "R202")
+					(reference "R802")
 					(unit 1)
 				)
 			)
@@ -3107,7 +3107,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d341a2bc-aa91-4bc6-8d80-d89015c6f48d")
-		(property "Reference" "C201"
+		(property "Reference" "C801"
 			(at 53.34 96.52 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3199,7 +3199,7 @@
 			)
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
-					(reference "C201")
+					(reference "C801")
 					(unit 1)
 				)
 			)
@@ -3216,7 +3216,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "d64c63d4-fd25-41bf-9717-8df3bf7ceba5")
-		(property "Reference" "#PWR0201"
+		(property "Reference" "#PWR0801"
 			(at 54.61 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -3282,7 +3282,7 @@
 			)
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
-					(reference "#PWR0201")
+					(reference "#PWR0801")
 					(unit 1)
 				)
 			)
@@ -3299,7 +3299,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ddb0014e-c137-4163-9395-0dc5e36e5df2")
-		(property "Reference" "C202"
+		(property "Reference" "C802"
 			(at 119.38 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3391,7 +3391,7 @@
 			)
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
-					(reference "C202")
+					(reference "C802")
 					(unit 1)
 				)
 			)
@@ -3408,7 +3408,7 @@
 		(in_pos_files no)
 		(dnp no)
 		(uuid "eb177224-8462-4012-a840-04ce91f40e22")
-		(property "Reference" "#PWR0202"
+		(property "Reference" "#PWR0802"
 			(at 55.88 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -3474,7 +3474,7 @@
 			)
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
-					(reference "#PWR0202")
+					(reference "#PWR0802")
 					(unit 1)
 				)
 			)
@@ -3491,7 +3491,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f7ccb874-52ea-4443-b266-cbac6df29d93")
-		(property "Reference" "TP201"
+		(property "Reference" "TP801"
 			(at 126.365 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3580,7 +3580,7 @@
 			)
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
-					(reference "TP201")
+					(reference "TP801")
 					(unit 1)
 				)
 			)
@@ -3597,7 +3597,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd20e426-aed9-49ca-bc79-6216f55dc76c")
-		(property "Reference" "R201"
+		(property "Reference" "R801"
 			(at 172.72 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3689,7 +3689,7 @@
 			)
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
-					(reference "R201")
+					(reference "R801")
 					(unit 1)
 				)
 			)

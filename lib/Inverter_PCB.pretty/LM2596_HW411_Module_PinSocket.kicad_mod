@@ -4,10 +4,10 @@
 	(generator_version "10.0")
 	(layer "F.Cu")
 	(property "Reference" "REF**"
-		(at 0 -7 0)
+		(at 20.05 -2.8 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "d056182b-9618-429f-bf03-7089f1d6ac2d")
+		(uuid "434b065d-a243-49ae-9707-61146ce72709")
 		(effects
 			(font
 				(size 1 1)
@@ -16,10 +16,10 @@
 		)
 	)
 	(property "Value" "LM2596_HW411_Module_PinSocket"
-		(at 0 -5.5 0)
+		(at 20.05 21.5 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "841156ff-2700-475f-8f2c-fa25a33b362e")
+		(uuid "28718145-0926-4c2f-a898-4361a156ed6b")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "c17ef7ae-b754-4fdd-8ddc-01dee0d54de7")
+		(uuid "fcdfdc8c-deb8-48c9-9bde-670d2b166d20")
 		(effects
 			(font
 				(size 1 1)
@@ -45,7 +45,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "d115057c-7a67-4a29-b925-5d37ac514f38")
+		(uuid "fe7022c2-8b9f-4eb4-93da-822a0652842e")
 		(effects
 			(font
 				(size 1 1)
@@ -55,11 +55,70 @@
 	)
 	(attr through_hole)
 	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.81 -1.41)
+		(end 41.91 20.21)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "43e3490c-6c1d-413d-bf83-7ef8bd1e8d87")
+	)
+	(fp_rect
+		(start -1.95 -1.55)
+		(end 42.05 20.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "6b90f28d-9f06-4e1a-bcf9-39ba4912cfb5")
+	)
+	(fp_rect
+		(start -1.7 -1.3)
+		(end 41.8 20.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "068a225a-a4d3-484e-877e-c549033216b1")
+	)
+	(fp_text user "IN"
+		(at 2.5 9.4 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "c7ef81a1-4bfb-4e03-9836-20758bd19174")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "OUT"
+		(at 37.6 9.4 90)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "40acc7d7-a2cb-4302-8137-c100a3931722")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
 	(fp_text user "${REFERENCE}"
-		(at 0 -4 0)
+		(at 20.05 9.4 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "0b5b94fa-8b45-4130-a048-afb4c03e8d52")
+		(uuid "33fae186-2b91-4193-a546-cd9d5c283ce3")
 		(effects
 			(font
 				(size 1 1)
@@ -73,7 +132,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "ae78f152-4142-4897-9017-12dff7619a51")
+		(uuid "fa0d6797-e358-42c9-93c9-086d25da1430")
 	)
 	(pad "2" thru_hole circle
 		(at 0 18.8)
@@ -81,7 +140,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "daf32709-6f3f-437a-a90f-2648f4462665")
+		(uuid "5399fb76-9fde-4242-b470-0016681f264f")
 	)
 	(pad "3" thru_hole circle
 		(at 40.1 0)
@@ -89,7 +148,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "28aa29c2-b65b-40fb-b9cd-a496edbc53e7")
+		(uuid "8f4d728c-7a3a-4e33-aaec-0af55311359b")
 	)
 	(pad "4" thru_hole circle
 		(at 40.1 18.8)
@@ -97,7 +156,51 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "96ebcad5-b67e-4929-a231-bc7938b996f7")
+		(uuid "eb8be9bd-d6c8-4b01-921f-29f6dddcd11b")
 	)
 	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x01_P2.54mm_Vertical.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x01_P2.54mm_Vertical.step"
+		(offset
+			(xyz 0 -18.8 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x01_P2.54mm_Vertical.step"
+		(offset
+			(xyz 40.1 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+	(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/PinSocket_1x01_P2.54mm_Vertical.step"
+		(offset
+			(xyz 40.1 -18.8 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
 )

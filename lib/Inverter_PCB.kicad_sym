@@ -985,8 +985,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 0 0 0)
+		(property "Footprint" "Inverter_PCB:LM2596_HW411_Module_PinSocket"
+			(at -0.508 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
