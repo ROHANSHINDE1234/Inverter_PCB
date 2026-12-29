@@ -784,7 +784,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Driver_FET:IR2110"
+		(symbol "Driver_FET:IR2110S"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -801,7 +801,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "IR2110"
+			(property "Value" "IR2110S"
 				(at 1.27 11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -812,7 +812,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+			(property "Footprint" "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -835,7 +835,7 @@
 					)
 				)
 			)
-			(property "Description" "High and Low Side Driver, 500V, 2.0/2.0A, PDIP-14"
+			(property "Description" "High and Low Side Driver, 500V, 2.0/2.0A, SOIC-16W"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -857,7 +857,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "DIP*W7.62mm*"
+			(property "ki_fp_filters" "SOIC*7.5x10.3mm*P1.27mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -868,7 +868,7 @@
 					)
 				)
 			)
-			(symbol "IR2110_0_1"
+			(symbol "IR2110S_0_1"
 				(rectangle
 					(start -5.08 -10.16)
 					(end 5.08 10.16)
@@ -881,7 +881,7 @@
 					)
 				)
 			)
-			(symbol "IR2110_1_1"
+			(symbol "IR2110S_1_1"
 				(pin output line
 					(at 7.62 -7.62 180)
 					(length 2.54)
@@ -955,6 +955,25 @@
 						)
 					)
 				)
+				(pin no_connect line
+					(at -5.08 5.08 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 				(pin passive line
 					(at 7.62 -2.54 180)
 					(length 2.54)
@@ -965,7 +984,7 @@
 							)
 						)
 					)
-					(number "5"
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -983,7 +1002,7 @@
 							)
 						)
 					)
-					(number "6"
+					(number "7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1001,116 +1020,7 @@
 							)
 						)
 					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at -5.08 5.08 0)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
 					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 12.7 270)
-					(length 2.54)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "HIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 -5.08 0)
-					(length 2.54)
-					(name "SD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "LIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 -12.7 90)
-					(length 2.54)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1129,7 +1039,135 @@
 							)
 						)
 					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 12.7 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "HIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -5.08 0)
+					(length 2.54)
+					(name "SD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "LIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 -12.7 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4996,7 +5034,7 @@
 		(fields_autoplaced yes)
 		(uuid "573777b3-0bee-4eed-81a4-e1c1205f893f")
 		(property "Reference" "R608"
-			(at 228.6 95.25 0)
+			(at 227.33 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5006,8 +5044,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10000"
-			(at 228.6 97.79 0)
+		(property "Value" "10k"
+			(at 227.33 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6097,7 +6135,7 @@
 				)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "B5819W"
 			(at 182.88 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6273,7 +6311,7 @@
 		(fields_autoplaced yes)
 		(uuid "9d76d824-661f-4910-862b-224c43ca5b10")
 		(property "Reference" "R607"
-			(at 228.6 52.07 0)
+			(at 227.33 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6283,8 +6321,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10000"
-			(at 228.6 54.61 0)
+		(property "Value" "10k"
+			(at 227.33 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7317,7 +7355,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Driver_FET:IR2110")
+		(lib_id "Driver_FET:IR2110S")
 		(at 160.02 52.07 0)
 		(unit 1)
 		(body_style 1)
@@ -7338,18 +7376,18 @@
 				(justify right)
 			)
 		)
-		(property "Value" "IR2110"
-			(at 147.32 41.91 0)
+		(property "Value" "IR2110S"
+			(at 161.29 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
 			(at 160.02 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -7372,7 +7410,7 @@
 				)
 			)
 		)
-		(property "Description" "High and Low Side Driver, 500V, 2.0/2.0A, PDIP-14"
+		(property "Description" "High and Low Side Driver, 500V, 2.0/2.0A, SOIC-16W"
 			(at 160.02 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -7424,6 +7462,12 @@
 		)
 		(pin "14"
 			(uuid "90c391a8-6848-4292-81b3-894c1a2bf9ce")
+		)
+		(pin "15"
+			(uuid "613aa1ac-91c3-4f3f-bb74-66040e971ff7")
+		)
+		(pin "16"
+			(uuid "67ca3f25-8557-4367-b31c-e42a479e89d1")
 		)
 		(instances
 			(project "Invertor"

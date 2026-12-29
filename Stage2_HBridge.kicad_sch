@@ -1495,7 +1495,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Driver_FET:IR2110"
+		(symbol "Driver_FET:IR2110S"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1512,7 +1512,7 @@
 					(justify left)
 				)
 			)
-			(property "Value" "IR2110"
+			(property "Value" "IR2110S"
 				(at 1.27 11.43 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1523,7 +1523,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+			(property "Footprint" "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1546,7 +1546,7 @@
 					)
 				)
 			)
-			(property "Description" "High and Low Side Driver, 500V, 2.0/2.0A, PDIP-14"
+			(property "Description" "High and Low Side Driver, 500V, 2.0/2.0A, SOIC-16W"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1568,7 +1568,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "DIP*W7.62mm*"
+			(property "ki_fp_filters" "SOIC*7.5x10.3mm*P1.27mm*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1579,7 +1579,7 @@
 					)
 				)
 			)
-			(symbol "IR2110_0_1"
+			(symbol "IR2110S_0_1"
 				(rectangle
 					(start -5.08 -10.16)
 					(end 5.08 10.16)
@@ -1592,7 +1592,7 @@
 					)
 				)
 			)
-			(symbol "IR2110_1_1"
+			(symbol "IR2110S_1_1"
 				(pin output line
 					(at 7.62 -7.62 180)
 					(length 2.54)
@@ -1666,6 +1666,25 @@
 						)
 					)
 				)
+				(pin no_connect line
+					(at -5.08 5.08 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 				(pin passive line
 					(at 7.62 -2.54 180)
 					(length 2.54)
@@ -1676,7 +1695,7 @@
 							)
 						)
 					)
-					(number "5"
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1694,7 +1713,7 @@
 							)
 						)
 					)
-					(number "6"
+					(number "7"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1712,116 +1731,7 @@
 							)
 						)
 					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at -5.08 5.08 0)
-					(length 2.54)
-					(hide yes)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
 					(number "8"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at 0 12.7 270)
-					(length 2.54)
-					(name "VDD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "9"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 0 0)
-					(length 2.54)
-					(name "HIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "10"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 -5.08 0)
-					(length 2.54)
-					(name "SD"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "11"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin input line
-					(at -7.62 -2.54 0)
-					(length 2.54)
-					(name "LIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "12"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin power_in line
-					(at -2.54 -12.7 90)
-					(length 2.54)
-					(name "VSS"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "13"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1840,7 +1750,135 @@
 							)
 						)
 					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 2.54 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 12.7 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "HIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -5.08 0)
+					(length 2.54)
+					(name "SD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "LIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
 					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 -12.7 90)
+					(length 2.54)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "16"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2472,7 +2510,7 @@
 		)
 		(uuid "a869b190-a368-4177-9b28-845c4527e5f8")
 	)
-	(text "G2  GATE DRIVER - LEG B  (IR2110)"
+	(text "G2  GATE DRIVER - LEG B  (IR2110S)"
 		(exclude_from_sim no)
 		(at 15.24 85.09 0)
 		(effects
@@ -2498,7 +2536,7 @@
 		)
 		(uuid "587ec2e3-f802-4e67-bc71-e6de2ab17962")
 	)
-	(text "G1  GATE DRIVER - LEG A  (IR2110)"
+	(text "G1  GATE DRIVER - LEG A  (IR2110S)"
 		(exclude_from_sim no)
 		(at 15.24 24.13 0)
 		(effects
@@ -7449,7 +7487,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 224.282 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -8287,7 +8325,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 215.9 94.488 90)
 			(hide yes)
 			(show_name no)
@@ -10021,7 +10059,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 120.142 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -10070,7 +10108,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Driver_FET:IR2110")
+		(lib_id "Driver_FET:IR2110S")
 		(at 41.91 114.3 0)
 		(unit 1)
 		(body_style 1)
@@ -10091,8 +10129,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "IR2110"
-			(at 44.45 129.54 0)
+		(property "Value" "IR2110S"
+			(at 43.18 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10102,7 +10140,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
 			(at 41.91 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -10110,6 +10148,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(italic yes)
 				)
 			)
 		)
@@ -10124,7 +10163,7 @@
 				)
 			)
 		)
-		(property "Description" "High and Low Side Driver, 500V, 2.0/2.0A, PDIP-14"
+		(property "Description" "High and Low Side Driver, 500V, 2.0/2.0A, SOIC-16W"
 			(at 41.91 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -10199,6 +10238,12 @@
 		(pin "14"
 			(uuid "e39dbf0b-56e2-4621-aaca-bb75c9c47764")
 		)
+		(pin "16"
+			(uuid "7e3328bc-6e18-4d38-b4a5-38c01aff57f1")
+		)
+		(pin "15"
+			(uuid "393ce94e-87f1-4d9a-9461-976eb507cf32")
+		)
 		(instances
 			(project "Invertor"
 				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/3ac82c3b-f591-49c4-9923-77537f86734a"
@@ -10215,7 +10260,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Driver_FET:IR2110")
+		(lib_id "Driver_FET:IR2110S")
 		(at 41.91 53.34 0)
 		(unit 1)
 		(body_style 1)
@@ -10236,8 +10281,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "IR2110"
-			(at 44.45 68.58 0)
+		(property "Value" "IR2110S"
+			(at 43.18 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10247,7 +10292,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm"
 			(at 41.91 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -10255,6 +10300,7 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(italic yes)
 				)
 			)
 		)
@@ -10269,7 +10315,7 @@
 				)
 			)
 		)
-		(property "Description" "High and Low Side Driver, 500V, 2.0/2.0A, PDIP-14"
+		(property "Description" "High and Low Side Driver, 500V, 2.0/2.0A, SOIC-16W"
 			(at 41.91 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -10343,6 +10389,12 @@
 		)
 		(pin "14"
 			(uuid "abbe35ff-3f51-4e52-b7d8-4cde0231d915")
+		)
+		(pin "15"
+			(uuid "7b5f4be6-b480-469b-a50e-680dcd759993")
+		)
+		(pin "16"
+			(uuid "8b941669-1d8d-4d4c-8332-fdde1e96b761")
 		)
 		(instances
 			(project "Invertor"
@@ -10905,7 +10957,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
 			(at 132.08 90.932 90)
 			(hide yes)
 			(show_name no)

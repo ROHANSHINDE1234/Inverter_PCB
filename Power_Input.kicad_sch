@@ -2152,7 +2152,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector:Tag-Connect_TC2030-IDC-FP_2x03_P1.27mm_Vertical"
+		(property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
 			(at 41.91 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -2627,7 +2627,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BZX85C15"
+		(property "Value" "MMSZ5245B"
 			(at 90.17 49.5299 90)
 			(show_name no)
 			(do_not_autoplace no)

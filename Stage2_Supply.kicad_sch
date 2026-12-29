@@ -766,7 +766,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Regulator_Linear:LM317_TO-220"
+		(symbol "Regulator_Linear:LM317_SOT-223"
 			(pin_names
 				(offset 0.254)
 			)
@@ -785,7 +785,7 @@
 					)
 				)
 			)
-			(property "Value" "LM317_TO-220"
+			(property "Value" "LM317_SOT-223"
 				(at 0 3.175 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -796,7 +796,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
 				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -819,7 +819,7 @@
 					)
 				)
 			)
-			(property "Description" "1.5A 35V Adjustable Linear Regulator, TO-220"
+			(property "Description" "1.5A 35V Adjustable Linear Regulator, SOT-223"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -841,7 +841,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "TO?220*"
+			(property "ki_fp_filters" "SOT?223*TabPin2*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -852,7 +852,7 @@
 					)
 				)
 			)
-			(symbol "LM317_TO-220_0_1"
+			(symbol "LM317_SOT-223_0_1"
 				(rectangle
 					(start -5.08 1.905)
 					(end 5.08 -5.08)
@@ -865,7 +865,7 @@
 					)
 				)
 			)
-			(symbol "LM317_TO-220_1_1"
+			(symbol "LM317_SOT-223_1_1"
 				(pin input line
 					(at 0 -7.62 90)
 					(length 2.54)
@@ -2659,7 +2659,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Regulator_Linear:LM317_TO-220")
+		(lib_id "Regulator_Linear:LM317_SOT-223")
 		(at 157.48 88.9 0)
 		(unit 1)
 		(body_style 1)
@@ -2679,24 +2679,26 @@
 				)
 			)
 		)
-		(property "Value" "LM317"
-			(at 157.48 82.55 0)
+		(property "Value" "LM317_SOT-223"
+			(at 157.48 85.725 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
-			(at 157.48 88.9 0)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+			(at 157.48 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
+					(italic yes)
 				)
 			)
 		)
@@ -2711,7 +2713,7 @@
 				)
 			)
 		)
-		(property "Description" "1.5A 35V Adjustable Linear Regulator, TO-220"
+		(property "Description" "1.5A 35V Adjustable Linear Regulator, SOT-223"
 			(at 157.48 88.9 0)
 			(hide yes)
 			(show_name no)
