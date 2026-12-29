@@ -2883,7 +2883,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 226.06 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3064,7 +3064,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "6N137"
+		(property "Value" "6N137S"
 			(at 102.87 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3075,7 +3075,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Package_DIP:SMDIP-8_W9.53mm"
 			(at 106.68 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -3202,7 +3202,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 142.24 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -3311,7 +3311,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 215.9 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3663,7 +3663,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 114.3 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -3878,7 +3878,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 124.46 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4176,7 +4176,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 124.46 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -4283,7 +4283,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 81.28 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -5102,7 +5102,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 226.06 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -5315,7 +5315,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 182.88 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -5422,7 +5422,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 182.88 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -5520,7 +5520,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "6N137"
+		(property "Value" "6N137S"
 			(at 204.47 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5531,7 +5531,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Package_DIP:SMDIP-8_W9.53mm"
 			(at 208.28 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -5656,7 +5656,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 81.28 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -5925,7 +5925,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 142.24 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -6034,7 +6034,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 111.76 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -6143,7 +6143,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 142.24 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -6412,7 +6412,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 243.84 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -6604,7 +6604,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 124.46 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -6702,7 +6702,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "6N137"
+		(property "Value" "6N137S"
 			(at 204.47 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6713,7 +6713,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Package_DIP:SMDIP-8_W9.53mm"
 			(at 208.28 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6829,7 +6829,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "6N137"
+		(property "Value" "6N137S"
 			(at 102.87 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6840,7 +6840,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Package_DIP:SMDIP-8_W9.53mm"
 			(at 106.68 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -7133,7 +7133,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 114.3 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -7325,7 +7325,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 215.9 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -7423,7 +7423,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "6N137"
+		(property "Value" "6N137S"
 			(at 102.87 66.04 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7434,7 +7434,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Package_DIP:SMDIP-8_W9.53mm"
 			(at 106.68 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -7636,7 +7636,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 81.28 97.79 0)
 			(hide yes)
 			(show_name no)

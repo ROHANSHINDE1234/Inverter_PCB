@@ -20,3 +20,7 @@
 ## Known limits of Rev A
 - Bus voltage drops when the battery falls below ~12.3 V (LM2596 needs 1.5 V headroom)
 - Square-wave firmware must NOT drive 230 V loads on the ~364 V doubler bus
+
+- Bus overvoltage protection (LM2596 failing short would push the bus to ~490 V at 14.4 V input)
+- Move to SMD packages (D2PAK MOSFETs, IR2110S SOIC-16 with new symbol, SMD electrolytics)
+- Stage 2 optos: SMDIP-8 Clearance8mm footprint or a slot between pad rows

@@ -4115,7 +4115,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 184.15 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -4203,7 +4203,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
 			(at 247.65 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -4534,7 +4534,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Diode_THT:D_DO-15_P10.16mm_Horizontal"
 			(at 247.65 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -4690,7 +4690,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 209.55 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -4929,7 +4929,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 209.55 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -5017,7 +5017,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 224.79 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5179,7 +5179,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 			(at 218.44 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -5263,7 +5263,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 196.85 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -5515,7 +5515,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "6N137"
+		(property "Value" "6N137S"
 			(at 62.23 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5526,7 +5526,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Package_DIP:SMDIP-8_W9.53mm"
 			(at 66.04 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -5647,7 +5647,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 101.6 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -5899,7 +5899,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "6N137"
+		(property "Value" "6N137S"
 			(at 62.23 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5910,7 +5910,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm"
+		(property "Footprint" "Package_DIP:SMDIP-8_W9.53mm"
 			(at 66.04 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -6107,7 +6107,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-14_W7.62mm"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 182.88 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6294,7 +6294,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-220-3_Vertical"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 224.79 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6463,7 +6463,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 			(at 250.19 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -6547,7 +6547,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 101.6 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -6810,7 +6810,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 149.86 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -6895,7 +6895,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 			(at 172.72 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6979,7 +6979,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 72.39 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -7080,7 +7080,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 			(at 218.44 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -7162,7 +7162,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
 			(at 250.19 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -7246,7 +7246,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 83.82 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -7730,7 +7730,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 40.64 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -7833,7 +7833,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 83.82 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -8017,7 +8017,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+		(property "Footprint" "Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder"
 			(at 40.64 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -8120,7 +8120,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 74.93 29.21 0)
 			(hide yes)
 			(show_name no)
