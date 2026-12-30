@@ -1,0 +1,148 @@
+(version 1)
+
+# Leg A gate drive: NODE_A, HO_A, VB_A and the Q1001 gate are only 12 V apart
+(rule "HV_A internal"
+    (condition "A.hasNetclass('HV_A') && B.hasNetclass('HV_A')")
+    (constraint clearance (min 0.3mm)))
+
+# Leg B gate drive: the same for NODE_B, HO_B, VB_B and the Q1003 gate
+(rule "HV_B internal"
+    (condition "A.hasNetclass('HV_B') && B.hasNetclass('HV_B')")
+    (constraint clearance (min 0.3mm)))
+
+# Pads inside one package: spacing fixed by the part itself
+(rule "Pkg Q1001" (condition "A.memberOfFootprint('Q1001') && B.memberOfFootprint('Q1001')") (constraint clearance (min 0.5mm)))
+(rule "Pkg Q1002" (condition "A.memberOfFootprint('Q1002') && B.memberOfFootprint('Q1002')") (constraint clearance (min 0.5mm)))
+(rule "Pkg Q1003" (condition "A.memberOfFootprint('Q1003') && B.memberOfFootprint('Q1003')") (constraint clearance (min 0.5mm)))
+(rule "Pkg Q1004" (condition "A.memberOfFootprint('Q1004') && B.memberOfFootprint('Q1004')") (constraint clearance (min 0.5mm)))
+(rule "Pkg U1001" (condition "A.memberOfFootprint('U1001') && B.memberOfFootprint('U1001')") (constraint clearance (min 0.5mm)))
+(rule "Pkg U1002" (condition "A.memberOfFootprint('U1002') && B.memberOfFootprint('U1002')") (constraint clearance (min 0.5mm)))
+(rule "Pkg C706"  (condition "A.memberOfFootprint('C706') && B.memberOfFootprint('C706')") (constraint clearance (min 0.5mm)))
+(rule "Pkg C707"  (condition "A.memberOfFootprint('C707') && B.memberOfFootprint('C707')") (constraint clearance (min 0.5mm)))
+(rule "Pkg J1001" (condition "A.memberOfFootprint('J1001') && B.memberOfFootprint('J1001')") (constraint clearance (min 0.5mm)))
+(rule "Pkg T701"  (condition "A.memberOfFootprint('T701') && B.memberOfFootprint('T701')") (constraint clearance (min 0.5mm)))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

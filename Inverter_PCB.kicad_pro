@@ -140,7 +140,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
+        "min_clearance": 0.2,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
@@ -499,7 +499,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.25,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -510,11 +510,60 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.3,
         "tuning_profile": "",
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 2.5,
+        "name": "HV",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.8,
+        "tuning_profile": "",
+        "via_diameter": 1.0,
+        "via_drill": 0.5
+      },
+      {
+        "clearance": 2.5,
+        "name": "HV_A",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.8,
+        "tuning_profile": ""
+      },
+      {
+        "clearance": 2.5,
+        "name": "HV_B",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.8,
+        "tuning_profile": ""
+      },
+      {
+        "clearance": 0.3,
+        "name": "POWER",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.5,
+        "tuning_profile": "",
+        "via_diameter": 1.0,
+        "via_drill": 0.5
+      },
+      {
+        "clearance": 0.6,
+        "name": "SW",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.5,
+        "tuning_profile": ""
       }
     ],
     "meta": {
@@ -522,7 +571,96 @@
     },
     "net_colors": {},
     "netclass_assignments": {},
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "POWER",
+        "pattern": "Net-(J201-Pin_2)"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "/Power Input/VBAT"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "GNDPWR"
+      },
+      {
+        "netclass": "POWER",
+        "pattern": "/Stage 1 Buck/VBUCK"
+      },
+      {
+        "netclass": "SW",
+        "pattern": "/Stage 1 Push-Pull/SW_A"
+      },
+      {
+        "netclass": "SW",
+        "pattern": "/Stage 1 Push-Pull/SW_B"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "/Stage 1 Transformer Doubler/BUS+"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "/Stage 1 Transformer Doubler/SEC_A"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "/Stage 1 Transformer Doubler/SEC_B"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(Q1001-D)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "/Stage 2 H-Bridge/AC_A"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(R1003-Pad1)"
+      },
+      {
+        "netclass": "HV",
+        "pattern": "Net-(R1007-Pad2)"
+      },
+      {
+        "netclass": "HV_A",
+        "pattern": "/Stage 2 H-Bridge/NODE_A"
+      },
+      {
+        "netclass": "HV_A",
+        "pattern": "/Stage 2 H-Bridge/HO_A"
+      },
+      {
+        "netclass": "HV_A",
+        "pattern": "Net-(D1001-K)"
+      },
+      {
+        "netclass": "HV_A",
+        "pattern": "Net-(D1003-K)"
+      },
+      {
+        "netclass": "HV_B",
+        "pattern": "/Stage 2 H-Bridge/NODE_B"
+      },
+      {
+        "netclass": "HV_B",
+        "pattern": "/Stage 2 H-Bridge/HO_B"
+      },
+      {
+        "netclass": "HV_B",
+        "pattern": "Net-(D1002-K)"
+      },
+      {
+        "netclass": "HV_B",
+        "pattern": "Net-(D1005-K)"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {

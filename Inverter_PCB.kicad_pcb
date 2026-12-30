@@ -34,6 +34,45 @@
 		(45 "User.4" user)
 	)
 	(setup
+		(stackup
+			(layer "F.SilkS"
+				(type "Top Silk Screen")
+			)
+			(layer "F.Paste"
+				(type "Top Solder Paste")
+			)
+			(layer "F.Mask"
+				(type "Top Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "F.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 1"
+				(type "core")
+				(thickness 1.51)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "B.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "B.Mask"
+				(type "Bottom Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "B.Paste"
+				(type "Bottom Solder Paste")
+			)
+			(layer "B.SilkS"
+				(type "Bottom Silk Screen")
+			)
+			(copper_finish "None")
+			(dielectric_constraints no)
+		)
 		(pad_to_mask_clearance 0)
 		(allow_soldermask_bridges_in_footprints no)
 		(tenting
@@ -50,6 +89,7 @@
 		)
 		(capping no)
 		(filling no)
+		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -22415,14 +22455,14 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+	(footprint "Capacitor_SMD:C_1812_4532Metric_Pad1.57x3.40mm_HandSolder"
 		(layer "F.Cu")
 		(uuid "8953b20b-c6c4-4b1c-9734-e8322649e353")
 		(at 149.755 83.225)
-		(descr "Capacitor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(descr "Capacitor SMD 1812 (4532 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 		(tags "capacitor handsolder")
 		(property "Reference" "C1012"
-			(at 0 -1.85 0)
+			(at 0 -2.65 0)
 			(layer "F.SilkS")
 			(uuid "394cf45f-31eb-40bc-b4d2-1b59fa3b8ed6")
 			(effects
@@ -22432,8 +22472,8 @@
 				)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 0 1.85 0)
+		(property "Value" "100nF 500V"
+			(at 0 2.65 0)
 			(layer "F.Fab")
 			(uuid "88506c62-29b0-451e-9fdf-853a8e57b230")
 			(effects
@@ -22482,7 +22522,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "f81c76e5-abd6-415e-8102-8269ccb35188")
+			(uuid "bda31166-3524-410b-80b2-edbff2123b43")
 			(effects
 				(font
 					(size 1 1)
@@ -22495,7 +22535,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "30a5e1c3-59a1-45af-9394-a30162611964")
+			(uuid "03ac2d09-a1f3-4cc2-9b21-bba0c76f4973")
 			(effects
 				(font
 					(size 1 1)
@@ -22516,18 +22556,8 @@
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
-			(start -0.711252 -0.91)
-			(end 0.711252 -0.91)
-			(stroke
-				(width 0.12)
-				(type solid)
-			)
-			(layer "F.SilkS")
-			(uuid "f640c1eb-f03c-436e-8d3d-0cb4391c123e")
-		)
-		(fp_line
-			(start -0.711252 0.91)
-			(end 0.711252 0.91)
+			(start -1.161252 -1.71)
+			(end 1.161252 -1.71)
 			(stroke
 				(width 0.12)
 				(type solid)
@@ -22535,9 +22565,19 @@
 			(layer "F.SilkS")
 			(uuid "7063298a-c153-4e6b-a5ee-908277570083")
 		)
+		(fp_line
+			(start -1.161252 1.71)
+			(end 1.161252 1.71)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f640c1eb-f03c-436e-8d3d-0cb4391c123e")
+		)
 		(fp_rect
-			(start -2.48 -1.15)
-			(end 2.48 1.15)
+			(start -3.18 -1.95)
+			(end 3.18 1.95)
 			(stroke
 				(width 0.05)
 				(type solid)
@@ -22547,8 +22587,8 @@
 			(uuid "7efbdb19-cf48-4558-8b40-81a2da94e4ff")
 		)
 		(fp_rect
-			(start -1.6 -0.8)
-			(end 1.6 0.8)
+			(start -2.25 -1.6)
+			(end 2.25 1.6)
 			(stroke
 				(width 0.1)
 				(type solid)
@@ -22563,31 +22603,31 @@
 			(uuid "12ef508b-8bad-486f-87c2-c438e624ebc8")
 			(effects
 				(font
-					(size 0.8 0.8)
-					(thickness 0.12)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
 		(pad "1" smd roundrect
-			(at -1.5625 0)
-			(size 1.325 1.8)
+			(at -2.1375 0)
+			(size 1.575 3.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.188679)
+			(roundrect_rratio 0.15873)
 			(net "Net-(Q1001-D)")
 			(pintype "passive")
 			(uuid "0573ab70-5107-40cb-918c-636d8d1a92fd")
 		)
 		(pad "2" smd roundrect
-			(at 1.5625 0)
-			(size 1.325 1.8)
+			(at 2.1375 0)
+			(size 1.575 3.4)
 			(layers "F.Cu" "F.Mask" "F.Paste")
-			(roundrect_rratio 0.188679)
+			(roundrect_rratio 0.15873)
 			(net "BUS-")
 			(pintype "passive")
 			(uuid "0b9f84c7-1f1c-4a8b-a85b-79ac5565d411")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1206_3216Metric.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_1812_4532Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
