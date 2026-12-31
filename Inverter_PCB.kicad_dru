@@ -21,7 +21,7 @@
 (rule "Pkg C707"  (condition "A.memberOfFootprint('C707') && B.memberOfFootprint('C707')") (constraint clearance (min 0.5mm)))
 (rule "Pkg J1001" (condition "A.memberOfFootprint('J1001') && B.memberOfFootprint('J1001')") (constraint clearance (min 0.5mm)))
 (rule "Pkg T701"  (condition "A.memberOfFootprint('T701') && B.memberOfFootprint('T701')") (constraint clearance (min 0.5mm)))
-
+(rule "Pkg L1001" (condition "A.memberOfFootprint('L1001') && B.memberOfFootprint('L1001')") (constraint clearance (min 0.5mm)))
 
 
 
