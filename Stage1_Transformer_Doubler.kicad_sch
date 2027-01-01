@@ -1644,6 +1644,12 @@
 		(uuid "7cb04f18-7eed-4c1f-b34f-e0e3d5bf13d0")
 	)
 	(junction
+		(at 91.44 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "818861cb-6857-456e-ae23-87bab2d9eb9b")
+	)
+	(junction
 		(at 85.09 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1666,6 +1672,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b083292e-048d-4b33-b14b-35ede7b3fe7c")
+	)
+	(junction
+		(at 85.09 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b4a11ed3-628b-4b57-bcc7-d39088e2f2d7")
 	)
 	(junction
 		(at 209.55 97.79)
@@ -1777,6 +1789,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 88.9) (xy 104.14 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b85f71d-81cf-4aac-8a76-f7b34bb34126")
+	)
+	(wire
+		(pts
 			(xy 97.79 132.08) (xy 104.14 132.08)
 		)
 		(stroke
@@ -1844,6 +1866,16 @@
 			(type default)
 		)
 		(uuid "48db55a0-8a82-45b0-96ed-3266c3891316")
+	)
+	(wire
+		(pts
+			(xy 85.09 100.33) (xy 85.09 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4cf0b110-cc42-42be-ad12-80f4a96cc9d1")
 	)
 	(wire
 		(pts
@@ -1997,6 +2029,16 @@
 	)
 	(wire
 		(pts
+			(xy 91.44 100.33) (xy 85.09 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97507eda-3a87-4a74-b21a-4f29f0fe5405")
+	)
+	(wire
+		(pts
 			(xy 73.66 71.12) (xy 86.36 71.12)
 		)
 		(stroke
@@ -2047,13 +2089,23 @@
 	)
 	(wire
 		(pts
-			(xy 85.09 88.9) (xy 104.14 88.9)
+			(xy 85.09 88.9) (xy 91.44 88.9)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "ab094b47-060c-48d0-8c4d-f072ca9aec42")
+	)
+	(wire
+		(pts
+			(xy 91.44 92.71) (xy 91.44 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "af330329-9a6d-4287-8b66-e0a4bac04334")
 	)
 	(wire
 		(pts
@@ -2064,16 +2116,6 @@
 			(type default)
 		)
 		(uuid "b0ea88f0-7a03-4694-931e-3db27967ee0f")
-	)
-	(wire
-		(pts
-			(xy 85.09 100.33) (xy 85.09 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b9706096-c711-4cd2-b012-37bb65fc5b02")
 	)
 	(wire
 		(pts
@@ -3186,7 +3228,7 @@
 		(dnp no)
 		(uuid "5608e311-71a0-45cd-81d8-2913bcc303b1")
 		(property "Reference" "C701"
-			(at 88.9 94.3609 0)
+			(at 75.946 94.996 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3197,7 +3239,7 @@
 			)
 		)
 		(property "Value" "470 µF / 25 V"
-			(at 85.852 99.568 0)
+			(at 69.088 99.568 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3419,6 +3461,88 @@
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/2d60dfc4-fe52-4cbf-b27c-67cac6cbe4a7"
 					(reference "TP702")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 91.44 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8862d90f-a097-41f2-85e7-0dd9eba04d63")
+		(property "Reference" "C708"
+			(at 95.25 95.2499 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF 25V"
+			(at 95.25 97.7899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
+			(at 92.4052 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 91.44 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "08b15f0a-19cf-4d5c-993b-b81b12e50a92")
+		)
+		(pin "2"
+			(uuid "90409e2f-8059-4d72-bec8-ccef71a3915c")
+		)
+		(instances
+			(project "Inverter_PCB"
+				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/2d60dfc4-fe52-4cbf-b27c-67cac6cbe4a7"
+					(reference "C708")
 					(unit 1)
 				)
 			)
