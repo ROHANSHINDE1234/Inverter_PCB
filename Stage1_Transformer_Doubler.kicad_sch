@@ -1698,22 +1698,10 @@
 		(uuid "d9c20568-b71d-4665-bbda-34529db966e6")
 	)
 	(junction
-		(at 86.36 71.12)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e2314f9f-721a-520a-a793-361ef5948228")
-	)
-	(junction
 		(at 190.5 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ed333875-9a52-4f5c-be92-fcf2de843205")
-	)
-	(junction
-		(at 86.36 116.84)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f1715787-bf7a-5ba1-a802-5d7f6260f78a")
 	)
 	(junction
 		(at 209.55 85.09)
@@ -1829,7 +1817,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 71.12) (xy 97.79 71.12)
+			(xy 73.66 71.12) (xy 97.79 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2009,16 +1997,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 116.84) (xy 86.36 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "917c1ed8-b255-4c83-8c94-7a4db566524b")
-	)
-	(wire
-		(pts
 			(xy 97.79 124.46) (xy 97.79 132.08)
 		)
 		(stroke
@@ -2036,16 +2014,6 @@
 			(type default)
 		)
 		(uuid "97507eda-3a87-4a74-b21a-4f29f0fe5405")
-	)
-	(wire
-		(pts
-			(xy 73.66 71.12) (xy 86.36 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9757e402-5dd2-4d3f-aa8f-fbd12290deb3")
 	)
 	(wire
 		(pts
@@ -2279,7 +2247,7 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 116.84) (xy 97.79 116.84)
+			(xy 73.66 116.84) (xy 97.79 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3385,88 +3353,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 86.36 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6ef94324-c03e-42e1-b522-8899a4d3020b")
-		(property "Reference" "TP702"
-			(at 86.36 123.19 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Transformer_pin2"
-			(at 86.36 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
-			(at 86.36 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 86.36 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2538a867-e6b5-4bfa-801c-e2edef9eebe9")
-		)
-		(instances
-			(project "Invertor"
-				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/b937cc6c-2e50-58ef-a1da-6993ea69d23b"
-					(reference "TP6")
-					(unit 1)
-				)
-			)
-			(project "Inverter_PCB"
-				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/2d60dfc4-fe52-4cbf-b27c-67cac6cbe4a7"
-					(reference "TP702")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 91.44 96.52 0)
 		(unit 1)
@@ -3543,88 +3429,6 @@
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/2d60dfc4-fe52-4cbf-b27c-67cac6cbe4a7"
 					(reference "C708")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 86.36 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "88c1ab0c-43a7-4032-97c0-8264f5f2ac7b")
-		(property "Reference" "TP701"
-			(at 86.36 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Transformer_pin1"
-			(at 86.36 67.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
-			(at 86.36 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 86.36 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 86.36 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7f0f32bf-9b6e-48ec-80e2-084b4bbc83f3")
-		)
-		(instances
-			(project "Invertor"
-				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/b937cc6c-2e50-58ef-a1da-6993ea69d23b"
-					(reference "TP5")
-					(unit 1)
-				)
-			)
-			(project "Inverter_PCB"
-				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/2d60dfc4-fe52-4cbf-b27c-67cac6cbe4a7"
-					(reference "TP701")
 					(unit 1)
 				)
 			)
