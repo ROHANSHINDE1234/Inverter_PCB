@@ -1525,12 +1525,6 @@
 		(uuid "b821be0d-6caa-40ce-880e-0219f95705a0")
 	)
 	(junction
-		(at 124.46 111.76)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c00f16c7-03b1-46c7-85e0-b932ac68cf6d")
-	)
-	(junction
 		(at 170.18 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1624,7 +1618,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 111.76) (xy 142.24 111.76)
+			(xy 116.84 111.76) (xy 142.24 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1912,16 +1906,6 @@
 			(color 200 0 0 1)
 		)
 		(uuid "c916d453-44dd-442c-be15-4aabcc2d1e28")
-	)
-	(wire
-		(pts
-			(xy 116.84 111.76) (xy 124.46 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d322f35d-12bf-42f1-9c93-07ff09f11a03")
 	)
 	(wire
 		(pts
@@ -2266,112 +2250,6 @@
 			(project "Inverter_PCB"
 				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
 					(reference "C805")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 124.46 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2071a559-5536-47e3-a7c3-8b8193af4a75")
-		(property "Reference" "TP802"
-			(at 126.365 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TP_BUSN"
-			(at 126.365 109.22 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm"
-			(at 124.46 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 124.46 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Rating" "-"
-			(at 124.46 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "BUS- test point (supply)"
-			(at 124.46 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ccb36c32-595c-4d56-bc2d-616f3810992c")
-		)
-		(instances
-			(project "Invertor"
-				(path "/0d35483a-0b12-46cc-b9f2-896fd6831779/07d9a7b0-ba3f-4f57-a512-f5c046f02be3"
-					(reference "TP25")
-					(unit 1)
-				)
-			)
-			(project "Inverter_PCB"
-				(path "/72565202-2a5d-4265-b7dd-d6755e8512d7/cc831510-98ef-4652-996c-e23ea3465116"
-					(reference "TP802")
 					(unit 1)
 				)
 			)
